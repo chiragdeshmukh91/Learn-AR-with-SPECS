@@ -1,0 +1,203 @@
+- !<AssetImportMetadata/4689c033-2277-4fdf-a899-0767ea02e4c7>
+  ImportedAssetIds:
+    .hidden/K_Brass: !<reference> 4205bbc4-d95f-41a6-ab9f-f0231e56fddf
+    26ba073d67b9d0dd: !<reference> 7a60453b-38aa-4ffd-b37d-91686551de5c
+    47cf09a5e7ce90ce: !<reference> de26b245-5515-4382-8264-b23a067c280b
+    737ea6ac4cb69be8: !<reference> 809de13f-0e5d-4174-866a-3116c8dd3111
+    761a8da0e4175fb0: !<reference> 3654a064-aa3c-4378-82c1-749f07f12dca
+    88ab437fd121cc69: !<reference> ac12e5b7-484a-4f03-835b-1959a3e26c59
+    8c2c6f3cf8d060fd: !<reference> 8b4f99db-1331-4d6d-aa4d-09557d03e041
+    Materials/K_Brass: !<reference> d7d579ff-1bfc-401a-ab71-caac38c98099
+    Materials/K_Brass|K_Brass|GraphPassInfo: !<reference> aa46c872-db66-405e-ac57-bbacee8d3dca
+    Materials/K_LinenWhite: !<reference> 790e14b4-45c5-4b39-8a85-c32c9943f903
+    Materials/K_LinenWhite|K_LinenWhite|GraphPassInfo: !<reference> ce45b04d-6949-4d38-9009-2fa2574be909
+    Materials/K_Oak: !<reference> 1be1f141-d02f-4dec-a0f1-daec704c1ea5
+    Materials/K_Oak|K_Oak|GraphPassInfo: !<reference> 865763eb-f441-4662-b0f8-c980e2f76a66
+    Materials/K_ShirtBlue: !<reference> 9bb7953e-c25a-4f97-9c2a-a67e685cdbdc
+    Materials/K_ShirtBlue|K_ShirtBlue|GraphPassInfo: !<reference> 0b2ea8b2-1372-452d-8c33-b37f0572d740
+    Meshes/K_HangingShirt: !<reference> d345f08d-91f3-4601-8780-e4856652ddea
+    Meshes/K_HangingShirt1: !<reference> 281f2468-d3e5-4e2b-8d01-5e7cd0929d5e
+    Meshes/K_HangingShirt2: !<reference> 1ae42e33-96f3-41e0-be2f-75927270a462
+    Meshes/K_HangingShirt3: !<reference> 607b4a6b-19d7-4037-8d09-2289ed559ed6
+    Scene: !<reference> fd7854f6-34d5-48e1-96fa-3b9156686c8d
+    a4c8d610f0d512f9: !<reference> b6b326cd-e9a0-472b-81a3-30143a887446
+    ec607d66417f8b49: !<reference> d72b7a14-a2ed-48ac-9873-34d587cb2538
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> fd7854f6-34d5-48e1-96fa-3b9156686c8d
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> e35e5592-5c0d-49c9-bf63-e35648c12494
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/3654a064-aa3c-4378-7d3e-8b60f80ed235>
+  PrefabRemaps:
+    []
+  Name: K_HangingShirt
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9bb7953e-c25a-4f97-9c2a-a67e685cdbdc
+  Mesh: !<reference> 1ae42e33-96f3-41e0-be2f-75927270a462
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/7a60453b-38aa-4ffd-4c82-6e979aae21a3>
+  PrefabRemaps:
+    []
+  Name: K_HangingShirt
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ac12e5b7-484a-4f03-7ca4-e6a65c1d93a6
+  Components:
+    []
+- !<RenderMeshVisual/809de13f-0e5d-4174-7995-cee93722ceee>
+  PrefabRemaps:
+    []
+  Name: K_HangingShirt
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d7d579ff-1bfc-401a-ab71-caac38c98099
+  Mesh: !<reference> d345f08d-91f3-4601-8780-e4856652ddea
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8b4f99db-1331-4d6d-55b2-f6aa82fc1fbe>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b6b326cd-e9a0-472b-7e5c-cfebc5778bb9
+  Components:
+    []
+- !<SceneObject/ac12e5b7-484a-4f03-7ca4-e6a65c1d93a6>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8b4f99db-1331-4d6d-55b2-f6aa82fc1fbe
+  Components:
+    []
+- !<SceneObject/b6b326cd-e9a0-472b-7e5c-cfebc5778bb9>
+  PrefabRemaps:
+    []
+  Name: K_HangingShirt
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 809de13f-0e5d-4174-7995-cee93722ceee
+    - !<own> de26b245-5515-4382-7d9b-4dc5f983d7f4
+    - !<own> 3654a064-aa3c-4378-7d3e-8b60f80ed235
+    - !<own> d72b7a14-a2ed-48ac-678c-cb2a7834dac7
+- !<RenderMeshVisual/d72b7a14-a2ed-48ac-678c-cb2a7834dac7>
+  PrefabRemaps:
+    []
+  Name: K_HangingShirt
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 790e14b4-45c5-4b39-8a85-c32c9943f903
+  Mesh: !<reference> 607b4a6b-19d7-4037-8d09-2289ed559ed6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/de26b245-5515-4382-7d9b-4dc5f983d7f4>
+  PrefabRemaps:
+    []
+  Name: K_HangingShirt
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1be1f141-d02f-4dec-a0f1-daec704c1ea5
+  Mesh: !<reference> 281f2468-d3e5-4e2b-8d01-5e7cd0929d5e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/e35e5592-5c0d-49c9-bf63-e35648c12494>
+  Prototype: !<ObjectOwner/71d3ff26-a1b6-44fb-9dd6-765d83097acc>
+    PackagePath: ""
+    objects:
+      - !<own> 7a60453b-38aa-4ffd-4c82-6e979aae21a3

@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/bb5dc7dd-892d-410d-b00b-162e63983c25>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 24e46a89-303f-43a6-bd70-feb4e874f6ea
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 24e46a89-303f-43a6-bd70-feb4e874f6ea
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 7f8c2645-9f0f-4cba-9da2-9ffb0e057acc
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/7f8c2645-9f0f-4cba-9da2-9ffb0e057acc>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: eef05b48-1c31-4bef-9da9-406aa57994e5
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    enableCorrection: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - enableCorrection: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - "// @input bool enableCorrection = true {\"hint\":\"Convert each furniture material's baseColorFactor from sRGB to linear\"}"

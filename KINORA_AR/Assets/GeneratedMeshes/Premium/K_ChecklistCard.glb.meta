@@ -1,0 +1,178 @@
+- !<AssetImportMetadata/625c41a9-2d55-45fc-bc24-2ecba0812b1e>
+  ImportedAssetIds:
+    .hidden/K_Brass: !<reference> 84a9dd64-bd10-48cd-bcc3-b7408ad06221
+    2526cd20e7ac77d1: !<reference> 03b57e72-d128-4331-a9fb-3f58237c9e01
+    26ba073d67b9d0dd: !<reference> e481a79b-b982-4371-b8c7-381a1ef0c8de
+    5a00ac60b3a45f68: !<reference> d5be272f-dfc2-4ad5-9d58-a1c634ba7bbb
+    88ab437fd121cc69: !<reference> 3ab4ace9-3386-4109-ae49-da07dc1c0d43
+    8c2c6f3cf8d060fd: !<reference> 6ad21ae7-568c-4c58-ad00-9bf4293e5cbb
+    98f2454e2845a483: !<reference> 606c91ee-6f76-4d01-ac4c-7d9cb7dafda4
+    Materials/K_Brass: !<reference> 7a99afcf-95c5-429c-a680-1c07ff3e0782
+    Materials/K_Brass|K_Brass|GraphPassInfo: !<reference> e9f0a3f4-6021-4a30-94d1-ce3f23c7738a
+    Materials/K_Oak: !<reference> b3ee1cf8-0c9c-4b8a-a515-60aa848dc4a6
+    Materials/K_Oak|K_Oak|GraphPassInfo: !<reference> 4a905be4-2901-4d3f-a4ce-be182cf95d85
+    Materials/K_Paper: !<reference> f15749c9-0c94-424d-b224-47a8f7510fe4
+    Materials/K_Paper|K_Paper|GraphPassInfo: !<reference> 344b02ca-187c-4b4b-aabf-86c226f9d577
+    Meshes/K_ChecklistCard: !<reference> 4c9275c6-f6b4-42a2-9de3-bbe77aa50aeb
+    Meshes/K_ChecklistCard1: !<reference> cdb3340d-4678-4452-b810-a4c7cbff7c6d
+    Meshes/K_ChecklistCard2: !<reference> d07fcb53-d183-4794-bf05-713f40d858b8
+    Scene: !<reference> 0c94cc8c-6865-4113-97b6-80d4c3477d69
+    f89e2801512afa9f: !<reference> a61bedac-36cc-4f71-b18c-135bd9a67675
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 0c94cc8c-6865-4113-97b6-80d4c3477d69
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 59650124-cb68-40d6-9157-586a7409e9ed
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/03b57e72-d128-4331-5604-c0a7dc8361fe>
+  PrefabRemaps:
+    []
+  Name: K_ChecklistCard
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b3ee1cf8-0c9c-4b8a-a515-60aa848dc4a6
+  Mesh: !<reference> 4c9275c6-f6b4-42a2-9de3-bbe77aa50aeb
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/3ab4ace9-3386-4109-51b6-25f823e3f2bc>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6ad21ae7-568c-4c58-52ff-640bd6c1a344
+  Components:
+    []
+- !<ObjectPrefabAssetData/59650124-cb68-40d6-9157-586a7409e9ed>
+  Prototype: !<ObjectOwner/aaaf607e-7733-4be0-9376-d86d2f6270b5>
+    PackagePath: ""
+    objects:
+      - !<own> e481a79b-b982-4371-4738-c7e5e10f3721
+- !<SceneObject/606c91ee-6f76-4d01-53b3-82634825025b>
+  PrefabRemaps:
+    []
+  Name: K_ChecklistCard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 03b57e72-d128-4331-5604-c0a7dc8361fe
+    - !<own> a61bedac-36cc-4f71-4e73-eca42659898a
+    - !<own> d5be272f-dfc2-4ad5-62a7-5e39cb458444
+- !<SceneObject/6ad21ae7-568c-4c58-52ff-640bd6c1a344>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 606c91ee-6f76-4d01-53b3-82634825025b
+  Components:
+    []
+- !<RenderMeshVisual/a61bedac-36cc-4f71-4e73-eca42659898a>
+  PrefabRemaps:
+    []
+  Name: K_ChecklistCard
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f15749c9-0c94-424d-b224-47a8f7510fe4
+  Mesh: !<reference> cdb3340d-4678-4452-b810-a4c7cbff7c6d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/d5be272f-dfc2-4ad5-62a7-5e39cb458444>
+  PrefabRemaps:
+    []
+  Name: K_ChecklistCard
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7a99afcf-95c5-429c-a680-1c07ff3e0782
+  Mesh: !<reference> d07fcb53-d183-4794-bf05-713f40d858b8
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/e481a79b-b982-4371-4738-c7e5e10f3721>
+  PrefabRemaps:
+    []
+  Name: K_ChecklistCard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3ab4ace9-3386-4109-51b6-25f823e3f2bc
+  Components:
+    []

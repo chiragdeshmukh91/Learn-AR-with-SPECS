@@ -1,0 +1,178 @@
+- !<AssetImportMetadata/58897e1c-d4c5-41e5-8a57-2ac19c3ef6e6>
+  ImportedAssetIds:
+    .hidden/K_Brass: !<reference> 2799fa1e-2f6f-4a48-bc78-aa2a41ec17e4
+    26ba073d67b9d0dd: !<reference> 6d7c830d-1e8f-4ba3-bc89-2eed06be1e30
+    88ab437fd121cc69: !<reference> 9fb92ee3-07ff-49a3-8b27-a8979ea601d6
+    8c2c6f3cf8d060fd: !<reference> d6f24b01-4c47-4789-ae1f-18da3f7067b2
+    Materials/K_Brass: !<reference> ed6f0f03-78f7-466f-ba0d-659626e4f8c7
+    Materials/K_Brass|K_Brass|GraphPassInfo: !<reference> b22819fd-2eab-4480-8f1e-d7679c634539
+    Materials/K_Bulb: !<reference> 07881dce-5882-49c5-a6c7-b1a278b3d878
+    Materials/K_Bulb|K_Bulb|GraphPassInfo: !<reference> eeb3de64-b92e-455e-ae21-792d137ba173
+    Materials/K_Shade: !<reference> c194ce2d-f6b3-4c12-ab29-d8ed9c3e4ce6
+    Materials/K_Shade|K_Shade|GraphPassInfo: !<reference> 7ee249b2-dcf1-4a75-8cbf-2abd527de87e
+    Meshes/K_FloorLamp: !<reference> bbaee148-272e-437d-aa4e-cfa48d451af6
+    Meshes/K_FloorLamp1: !<reference> a4ba9239-2745-4e19-aafc-c250c0dcc332
+    Meshes/K_FloorLamp2: !<reference> 7deb9754-2d2a-47c9-92c4-81577ad6f6db
+    Scene: !<reference> 238922a0-c08a-421c-b6e1-60819811e51b
+    a955d0c42126f612: !<reference> 893b4b50-3f1b-4033-bb6e-1bb0c7d82ad6
+    cadede53d3d2a046: !<reference> 2b4abc9e-b2b6-429c-bbd9-5e33bd2b81cc
+    d90c1af3d5c68909: !<reference> fd1283a1-9b5e-426e-ad10-6f88abc0f86f
+    f8046ec99fce7da5: !<reference> 7dbddeae-78f6-4202-b3fa-9d0df86e3f65
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 238922a0-c08a-421c-b6e1-60819811e51b
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 38f7f4d4-df11-4ce8-ba3f-7f1391dc0d99
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/2b4abc9e-b2b6-429c-4426-a1cc42d47e33>
+  PrefabRemaps:
+    []
+  Name: K_FloorLamp
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ed6f0f03-78f7-466f-ba0d-659626e4f8c7
+  Mesh: !<reference> bbaee148-272e-437d-aa4e-cfa48d451af6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/38f7f4d4-df11-4ce8-ba3f-7f1391dc0d99>
+  Prototype: !<ObjectOwner/e5d5991c-49ba-405d-a004-1b1c3ffa5074>
+    PackagePath: ""
+    objects:
+      - !<own> 6d7c830d-1e8f-4ba3-4376-d112f941e1cf
+- !<SceneObject/6d7c830d-1e8f-4ba3-4376-d112f941e1cf>
+  PrefabRemaps:
+    []
+  Name: K_FloorLamp
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9fb92ee3-07ff-49a3-74d8-57686159fe29
+  Components:
+    []
+- !<RenderMeshVisual/7dbddeae-78f6-4202-4c05-62f20791c09a>
+  PrefabRemaps:
+    []
+  Name: K_FloorLamp
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c194ce2d-f6b3-4c12-ab29-d8ed9c3e4ce6
+  Mesh: !<reference> a4ba9239-2745-4e19-aafc-c250c0dcc332
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/893b4b50-3f1b-4033-4491-e44f3827d529>
+  PrefabRemaps:
+    []
+  Name: K_FloorLamp
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 2b4abc9e-b2b6-429c-4426-a1cc42d47e33
+    - !<own> 7dbddeae-78f6-4202-4c05-62f20791c09a
+    - !<own> fd1283a1-9b5e-426e-52ef-9077543f0790
+- !<SceneObject/9fb92ee3-07ff-49a3-74d8-57686159fe29>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d6f24b01-4c47-4789-51e0-e725c08f984d
+  Components:
+    []
+- !<SceneObject/d6f24b01-4c47-4789-51e0-e725c08f984d>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 893b4b50-3f1b-4033-4491-e44f3827d529
+  Components:
+    []
+- !<RenderMeshVisual/fd1283a1-9b5e-426e-52ef-9077543f0790>
+  PrefabRemaps:
+    []
+  Name: K_FloorLamp
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 07881dce-5882-49c5-a6c7-b1a278b3d878
+  Mesh: !<reference> 7deb9754-2d2a-47c9-92c4-81577ad6f6db
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

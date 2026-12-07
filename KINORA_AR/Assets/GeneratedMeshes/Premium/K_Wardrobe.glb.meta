@@ -1,0 +1,328 @@
+- !<AssetImportMetadata/27f21ee7-9f96-45cf-bcf3-72bafd84ff74>
+  ImportedAssetIds:
+    .hidden/K_Brass: !<reference> 6c347c78-198d-43b6-9460-507d1d5f13ef
+    08be0c73c2795ff5: !<reference> 242f7ace-c29e-4ac5-9169-f00d722a4915
+    26ba073d67b9d0dd: !<reference> 45230ebe-8462-4d72-a888-9483ce76e0d6
+    74e0430760640b2a: !<reference> 2190c688-40ae-495b-b501-b7e8862849c0
+    75ba70124c8aca2e: !<reference> 933d77a3-68fc-4582-9af5-a7c6fa63032c
+    82bca92eb494363b: !<reference> 18312a43-ec88-45ca-8b1a-b7fbd289eb2a
+    86884d9b1a9a46a3: !<reference> 2c10118d-b052-44c5-ad92-9e6ffcabc10b
+    88ab437fd121cc69: !<reference> cade2eed-9525-47bb-8835-94b80e903b2c
+    8c2c6f3cf8d060fd: !<reference> a2b4a3fc-bbee-4c66-9b03-bc8aae435b93
+    Materials/K_Brass: !<reference> f205dd50-ebd7-4bd7-8798-518735339647
+    Materials/K_Brass|K_Brass|GraphPassInfo: !<reference> 769f7647-6ae3-4ab4-bfcf-0814b5c51e18
+    Materials/K_Cream: !<reference> ed4f8c24-483b-4a5c-99a8-20c24baaff04
+    Materials/K_Cream|K_Cream|GraphPassInfo: !<reference> 5b07d190-8483-48bf-90fd-ac20384f85c1
+    Materials/K_KnitOat: !<reference> 57607619-0cba-459b-adae-c5447caf223e
+    Materials/K_KnitOat|K_KnitOat|GraphPassInfo: !<reference> 6c01f85c-d2f2-4be3-96ec-a02202f4b95e
+    Materials/K_KnitSage: !<reference> ac925ee3-3df8-4d81-b0f5-3c447756a672
+    Materials/K_KnitSage|K_KnitSage|GraphPassInfo: !<reference> 3167e132-e1cb-4b0f-b8ea-f3add98155ea
+    Materials/K_LinenCream: !<reference> 57b0947c-a8ff-44b5-940e-1e0875c95fe8
+    Materials/K_LinenCream|K_LinenCream|GraphPassInfo: !<reference> 4c49a557-5116-41ce-876a-bef0537cc414
+    Materials/K_LinenSage: !<reference> 8bb3bbdd-1dca-4c61-9666-555fadfd02c3
+    Materials/K_LinenSage|K_LinenSage|GraphPassInfo: !<reference> 68374d56-75c8-406c-8cc7-db0b89ebce3f
+    Materials/K_Oak: !<reference> f10c7578-cbeb-4b5c-b52b-e7e05422f9dc
+    Materials/K_Oak|K_Oak|GraphPassInfo: !<reference> f5220dfe-8591-4e50-873b-64b81d57a60d
+    Materials/K_Rattan: !<reference> 1bbe8e4e-d7d6-4efd-be19-024a51dfc4d2
+    Materials/K_Rattan|K_Rattan|GraphPassInfo: !<reference> 57c50d4a-12b2-4a0e-ba74-846ebe442cc1
+    Materials/K_Sage: !<reference> 8b6d2ce0-2945-4407-8d99-26264b31585d
+    Materials/K_Sage|K_Sage|GraphPassInfo: !<reference> 382fcb61-28a5-40e9-87df-1630cd5e446c
+    Meshes/K_Wardrobe: !<reference> 248df465-a6d9-4a44-931d-8c7eba527b79
+    Meshes/K_Wardrobe1: !<reference> 86a83c9b-359a-4736-93cb-9d3d163b3f3a
+    Meshes/K_Wardrobe2: !<reference> 0feb6580-d7ef-42a7-8c76-5f5668c55258
+    Meshes/K_Wardrobe3: !<reference> 102c37a3-4bc1-4afc-8f9a-2d88939901bf
+    Meshes/K_Wardrobe4: !<reference> 8ba1e869-fab0-4ae5-84c6-9a93e8ad564d
+    Meshes/K_Wardrobe5: !<reference> c2b9df03-0355-4aae-b276-66355903da24
+    Meshes/K_Wardrobe6: !<reference> c1a932fa-7838-485c-883b-c32145702750
+    Meshes/K_Wardrobe7: !<reference> ca969d88-613f-42cb-8412-3dd34a1883fa
+    Meshes/K_Wardrobe8: !<reference> 9a98904c-eec7-4e13-85d3-cebb11143c1b
+    Scene: !<reference> 2a2b9f5c-ceb8-4656-81ca-3dc9ede962d5
+    abe8ae88d8e0f4a4: !<reference> 299b179a-e7e7-41fa-a882-30ef5212f24b
+    acf5fd8b13bfeb1c: !<reference> 12c02a8d-0ddd-445b-a686-cad166e0c01b
+    cadcccf79f7d2927: !<reference> cea8a19e-56d0-424b-9d77-3d691257341a
+    da1ed6f831261f19: !<reference> 1d1431a1-3017-4025-8e76-203f0e517ee3
+    f6ed86e63d83c958: !<reference> d0e6b085-3c1b-408a-9fbd-460897c14d58
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 2a2b9f5c-ceb8-4656-81ca-3dc9ede962d5
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 323f23eb-d292-46ed-9f59-54d4d6e9e8d6
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/12c02a8d-0ddd-445b-5979-352e991f3fe4>
+  PrefabRemaps:
+    []
+  Name: K_Wardrobe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f205dd50-ebd7-4bd7-8798-518735339647
+  Mesh: !<reference> 102c37a3-4bc1-4afc-8f9a-2d88939901bf
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/18312a43-ec88-45ca-74e5-48042d7614d5>
+  PrefabRemaps:
+    []
+  Name: K_Wardrobe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1bbe8e4e-d7d6-4efd-be19-024a51dfc4d2
+  Mesh: !<reference> 9a98904c-eec7-4e13-85d3-cebb11143c1b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/1d1431a1-3017-4025-7189-dfc0f1ae811c>
+  PrefabRemaps:
+    []
+  Name: K_Wardrobe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 57607619-0cba-459b-adae-c5447caf223e
+  Mesh: !<reference> 8ba1e869-fab0-4ae5-84c6-9a93e8ad564d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/2190c688-40ae-495b-4afe-481779d7b63f>
+  PrefabRemaps:
+    []
+  Name: K_Wardrobe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f10c7578-cbeb-4b5c-b52b-e7e05422f9dc
+  Mesh: !<reference> 86a83c9b-359a-4736-93cb-9d3d163b3f3a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/242f7ace-c29e-4ac5-6e96-0ff28dd5b6ea>
+  PrefabRemaps:
+    []
+  Name: K_Wardrobe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ed4f8c24-483b-4a5c-99a8-20c24baaff04
+  Mesh: !<reference> 248df465-a6d9-4a44-931d-8c7eba527b79
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/299b179a-e7e7-41fa-577d-cf10aded0db4>
+  PrefabRemaps:
+    []
+  Name: K_Wardrobe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 57b0947c-a8ff-44b5-940e-1e0875c95fe8
+  Mesh: !<reference> c1a932fa-7838-485c-883b-c32145702750
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/2c10118d-b052-44c5-526d-619003543ef4>
+  PrefabRemaps:
+    []
+  Name: K_Wardrobe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8bb3bbdd-1dca-4c61-9666-555fadfd02c3
+  Mesh: !<reference> c2b9df03-0355-4aae-b276-66355903da24
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/323f23eb-d292-46ed-9f59-54d4d6e9e8d6>
+  Prototype: !<ObjectOwner/a3cb3997-f2f8-4dfe-9205-b18d0e551d51>
+    PackagePath: ""
+    objects:
+      - !<own> 45230ebe-8462-4d72-5777-6b7c31891f29
+- !<SceneObject/45230ebe-8462-4d72-5777-6b7c31891f29>
+  PrefabRemaps:
+    []
+  Name: K_Wardrobe
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cade2eed-9525-47bb-77ca-6b47f16fc4d3
+  Components:
+    []
+- !<SceneObject/933d77a3-68fc-4582-650a-5839059cfcd3>
+  PrefabRemaps:
+    []
+  Name: K_Wardrobe
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 242f7ace-c29e-4ac5-6e96-0ff28dd5b6ea
+    - !<own> 2190c688-40ae-495b-4afe-481779d7b63f
+    - !<own> cea8a19e-56d0-424b-6288-c296eda8cbe5
+    - !<own> 12c02a8d-0ddd-445b-5979-352e991f3fe4
+    - !<own> 1d1431a1-3017-4025-7189-dfc0f1ae811c
+    - !<own> 2c10118d-b052-44c5-526d-619003543ef4
+    - !<own> 299b179a-e7e7-41fa-577d-cf10aded0db4
+    - !<own> d0e6b085-3c1b-408a-6042-b9f7683eb2a7
+    - !<own> 18312a43-ec88-45ca-74e5-48042d7614d5
+- !<SceneObject/a2b4a3fc-bbee-4c66-64fc-437551bca46c>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 933d77a3-68fc-4582-650a-5839059cfcd3
+  Components:
+    []
+- !<SceneObject/cade2eed-9525-47bb-77ca-6b47f16fc4d3>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a2b4a3fc-bbee-4c66-64fc-437551bca46c
+  Components:
+    []
+- !<RenderMeshVisual/cea8a19e-56d0-424b-6288-c296eda8cbe5>
+  PrefabRemaps:
+    []
+  Name: K_Wardrobe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8b6d2ce0-2945-4407-8d99-26264b31585d
+  Mesh: !<reference> 0feb6580-d7ef-42a7-8c76-5f5668c55258
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/d0e6b085-3c1b-408a-6042-b9f7683eb2a7>
+  PrefabRemaps:
+    []
+  Name: K_Wardrobe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ac925ee3-3df8-4d81-b0f5-3c447756a672
+  Mesh: !<reference> ca969d88-613f-42cb-8412-3dd34a1883fa
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

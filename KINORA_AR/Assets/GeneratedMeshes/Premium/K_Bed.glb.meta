@@ -1,0 +1,253 @@
+- !<AssetImportMetadata/f3588a91-ab92-487c-a61b-4530fb5988d0>
+  ImportedAssetIds:
+    .hidden/K_KnitOat: !<reference> 781a1aea-0ab6-4668-b395-4f76da034874
+    26ba073d67b9d0dd: !<reference> e7bb0896-e7de-46a4-b948-f7e9790dbbd2
+    3fb96a47eb1c95a3: !<reference> b4bb458f-1b60-4b02-9bde-01733dcb52ca
+    3fef980972dc90fc: !<reference> a677a62b-d2cf-4466-8c7f-f401639a2473
+    71e21078f56dad21: !<reference> c7716e3f-a7a8-46e1-9bbd-192476ca14c3
+    7ed03c1918053654: !<reference> 176986a4-a5f5-47ba-8043-e6fc80f9ec4f
+    88ab437fd121cc69: !<reference> 872742c4-da73-4a52-854b-59fd42bbd7c9
+    8c2c6f3cf8d060fd: !<reference> 7ab4e8b6-2455-440f-8967-bfceafe510af
+    95700822f98ee2ca: !<reference> be74236c-d503-4671-a656-6cbdf6c3575d
+    Materials/K_KnitOat: !<reference> 2fb54767-54e0-4d3c-8a2d-03777191b79c
+    Materials/K_KnitOat|K_KnitOat|GraphPassInfo: !<reference> 834b3f44-3068-4f7c-ae08-532a3ef17bd1
+    Materials/K_KnitSage: !<reference> 12d8af2c-c677-4946-8661-f6e2179b78dd
+    Materials/K_KnitSage|K_KnitSage|GraphPassInfo: !<reference> a0441ca1-8e03-4836-b44f-99b8d626af62
+    Materials/K_LinenCream: !<reference> 6c6327f9-fdc1-4e30-a590-a397d14a78e5
+    Materials/K_LinenCream|K_LinenCream|GraphPassInfo: !<reference> 37000bd3-ccb5-4aac-afe4-d16c1c932f6d
+    Materials/K_LinenSage: !<reference> 44b72709-3bf7-4c0e-bc88-be2bc9bd57f5
+    Materials/K_LinenSage|K_LinenSage|GraphPassInfo: !<reference> c068966f-a978-4c0a-b0bb-384e9c95911c
+    Materials/K_LinenWhite: !<reference> 562edb0a-a5b9-47ed-a57e-458352572811
+    Materials/K_LinenWhite|K_LinenWhite|GraphPassInfo: !<reference> 94996d97-daf6-4909-9043-13346861f7d9
+    Materials/K_Oak: !<reference> af07c839-db02-41f7-bd37-d0952f0213c6
+    Materials/K_Oak|K_Oak|GraphPassInfo: !<reference> 2d75e878-6572-4b8e-a4ce-f79340198170
+    Meshes/K_Bed: !<reference> 64bb8feb-857a-47c7-83cd-b3f308e5da46
+    Meshes/K_Bed1: !<reference> e683e918-1be0-48c7-aea2-d76da6d59600
+    Meshes/K_Bed2: !<reference> 3235922d-9357-4d95-a409-37bca5bd5cdc
+    Meshes/K_Bed3: !<reference> bf9cb8be-67c0-4b24-8646-7ffb0569b2b6
+    Meshes/K_Bed4: !<reference> 2a45e4e3-d564-42c7-970a-c646c609657d
+    Meshes/K_Bed5: !<reference> 8169837f-2c40-4888-9073-b2a2c1c8ef8b
+    Scene: !<reference> 3d06981c-258e-4433-ada4-7ecaac0cb769
+    b5d070a984eadc4a: !<reference> af36b23d-6527-4e1d-9152-e389d1dde652
+    cd27e40be82c3d53: !<reference> ff5bdeae-dd63-4884-9fc3-fe74e67cd849
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 3d06981c-258e-4433-ada4-7ecaac0cb769
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 69d27106-101c-4371-9310-29a44337814f
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/176986a4-a5f5-47ba-7fbc-19037f0613b0>
+  PrefabRemaps:
+    []
+  Name: K_Bed
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6c6327f9-fdc1-4e30-a590-a397d14a78e5
+  Mesh: !<reference> 3235922d-9357-4d95-a409-37bca5bd5cdc
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/69d27106-101c-4371-9310-29a44337814f>
+  Prototype: !<ObjectOwner/9c06a9d4-66f6-4adc-8dfe-cefe6b00fb29>
+    PackagePath: ""
+    objects:
+      - !<own> e7bb0896-e7de-46a4-46b7-081686f2442d
+- !<SceneObject/7ab4e8b6-2455-440f-7698-4031501aef50>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c7716e3f-a7a8-46e1-6442-e6db8935eb3c
+  Components:
+    []
+- !<SceneObject/872742c4-da73-4a52-7ab4-a602bd442836>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7ab4e8b6-2455-440f-7698-4031501aef50
+  Components:
+    []
+- !<RenderMeshVisual/a677a62b-d2cf-4466-7380-0bfe9c65db8c>
+  PrefabRemaps:
+    []
+  Name: K_Bed
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2fb54767-54e0-4d3c-8a2d-03777191b79c
+  Mesh: !<reference> 8169837f-2c40-4888-9073-b2a2c1c8ef8b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/af36b23d-6527-4e1d-6ead-1c762e2219ad>
+  PrefabRemaps:
+    []
+  Name: K_Bed
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 12d8af2c-c677-4946-8661-f6e2179b78dd
+  Mesh: !<reference> bf9cb8be-67c0-4b24-8646-7ffb0569b2b6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/b4bb458f-1b60-4b02-6421-fe8cc234ad35>
+  PrefabRemaps:
+    []
+  Name: K_Bed
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> af07c839-db02-41f7-bd37-d0952f0213c6
+  Mesh: !<reference> 64bb8feb-857a-47c7-83cd-b3f308e5da46
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/be74236c-d503-4671-59a9-9342093ca8a2>
+  PrefabRemaps:
+    []
+  Name: K_Bed
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 562edb0a-a5b9-47ed-a57e-458352572811
+  Mesh: !<reference> e683e918-1be0-48c7-aea2-d76da6d59600
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c7716e3f-a7a8-46e1-6442-e6db8935eb3c>
+  PrefabRemaps:
+    []
+  Name: K_Bed
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b4bb458f-1b60-4b02-6421-fe8cc234ad35
+    - !<own> be74236c-d503-4671-59a9-9342093ca8a2
+    - !<own> 176986a4-a5f5-47ba-7fbc-19037f0613b0
+    - !<own> af36b23d-6527-4e1d-6ead-1c762e2219ad
+    - !<own> ff5bdeae-dd63-4884-603c-018b198327b6
+    - !<own> a677a62b-d2cf-4466-7380-0bfe9c65db8c
+- !<SceneObject/e7bb0896-e7de-46a4-46b7-081686f2442d>
+  PrefabRemaps:
+    []
+  Name: K_Bed
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 872742c4-da73-4a52-7ab4-a602bd442836
+  Components:
+    []
+- !<RenderMeshVisual/ff5bdeae-dd63-4884-603c-018b198327b6>
+  PrefabRemaps:
+    []
+  Name: K_Bed
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 44b72709-3bf7-4c0e-bc88-be2bc9bd57f5
+  Mesh: !<reference> 2a45e4e3-d564-42c7-970a-c646c609657d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

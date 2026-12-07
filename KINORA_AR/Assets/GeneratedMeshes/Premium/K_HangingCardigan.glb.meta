@@ -1,0 +1,203 @@
+- !<AssetImportMetadata/213f6109-6b37-4b05-b018-1125b593a428>
+  ImportedAssetIds:
+    .hidden/K_Brass: !<reference> ce049577-f40d-4c4d-8009-8c09ca54de3c
+    0ab13bfd321f4231: !<reference> ae618bd1-9d49-4ad3-b8b8-c27bb7954f86
+    0f98e54d353a89d2: !<reference> f205beec-fcff-4a64-8563-2309045f240c
+    26ba073d67b9d0dd: !<reference> dcd4c487-7cc4-4769-b6cc-820bc4ab36a1
+    6f602dc2cd45944c: !<reference> 0d2671f4-86da-4fd2-9ccb-a2f098b028c3
+    88ab437fd121cc69: !<reference> c444bb83-61f9-4ffa-8e0d-93aece78162e
+    8c2c6f3cf8d060fd: !<reference> e889f9ec-eb05-4ed5-94fc-6fb74587b634
+    9ec665e6498863c2: !<reference> b8be66a6-5652-4442-9766-40204a0a2b96
+    Materials/K_Brass: !<reference> cab9d1a1-fec7-4c13-b27c-6c658fd6af36
+    Materials/K_Brass|K_Brass|GraphPassInfo: !<reference> e03bffe9-ae4f-434e-90bf-85c8d8ce8862
+    Materials/K_KnitBeige: !<reference> efdd6fd1-70fb-43fb-998a-61ab81bc7e1f
+    Materials/K_KnitBeige|K_KnitBeige|GraphPassInfo: !<reference> f07d626f-d895-405f-907b-2ead9e6ae38b
+    Materials/K_KnitOat: !<reference> a86f717f-bf38-4276-8696-0a5ff16efa1c
+    Materials/K_KnitOat|K_KnitOat|GraphPassInfo: !<reference> 729939a2-5783-4c8a-b2a8-873d93f578c0
+    Materials/K_Oak: !<reference> 2f7e88ce-1f1b-47a1-b028-0eb8d3d2f9c6
+    Materials/K_Oak|K_Oak|GraphPassInfo: !<reference> 4c6b0bd3-05f4-443e-a0dc-c8d0dff41deb
+    Meshes/K_HangingCardigan: !<reference> c71956d1-8c01-43f6-b2e7-f075ece82207
+    Meshes/K_HangingCardigan1: !<reference> 2eb24026-82f9-44cb-b8d7-6b412357bb6c
+    Meshes/K_HangingCardigan2: !<reference> 78d5d686-363d-4178-a280-10c5a64f625d
+    Meshes/K_HangingCardigan3: !<reference> 37e82050-e83a-4b35-b0d8-addc0f8921fe
+    Scene: !<reference> 6847e381-a337-40e4-8728-ae4037d28656
+    c4453e32cfaa0677: !<reference> 659c1f02-66fc-4c8f-8c04-6a6b2bb6da52
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 6847e381-a337-40e4-8728-ae4037d28656
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 064ca0cf-7601-470d-9f2c-c76bf47a33d6
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<ObjectPrefabAssetData/064ca0cf-7601-470d-9f2c-c76bf47a33d6>
+  Prototype: !<ObjectOwner/e058c998-98a3-4579-baf5-2be0ef48e61d>
+    PackagePath: ""
+    objects:
+      - !<own> dcd4c487-7cc4-4769-4933-7df43b54c95e
+- !<RenderMeshVisual/0d2671f4-86da-4fd2-6334-5d0f674fd73c>
+  PrefabRemaps:
+    []
+  Name: K_HangingCardigan
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a86f717f-bf38-4276-8696-0a5ff16efa1c
+  Mesh: !<reference> 78d5d686-363d-4178-a280-10c5a64f625d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/659c1f02-66fc-4c8f-73fb-9594d44925ad>
+  PrefabRemaps:
+    []
+  Name: K_HangingCardigan
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> cab9d1a1-fec7-4c13-b27c-6c658fd6af36
+  Mesh: !<reference> c71956d1-8c01-43f6-b2e7-f075ece82207
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/ae618bd1-9d49-4ad3-4747-3d84486ab079>
+  PrefabRemaps:
+    []
+  Name: K_HangingCardigan
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2f7e88ce-1f1b-47a1-b028-0eb8d3d2f9c6
+  Mesh: !<reference> 2eb24026-82f9-44cb-b8d7-6b412357bb6c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/b8be66a6-5652-4442-6899-bfdfb5f5d469>
+  PrefabRemaps:
+    []
+  Name: K_HangingCardigan
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> efdd6fd1-70fb-43fb-998a-61ab81bc7e1f
+  Mesh: !<reference> 37e82050-e83a-4b35-b0d8-addc0f8921fe
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c444bb83-61f9-4ffa-71f2-6c513187e9d1>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e889f9ec-eb05-4ed5-6b03-9048ba7849cb
+  Components:
+    []
+- !<SceneObject/dcd4c487-7cc4-4769-4933-7df43b54c95e>
+  PrefabRemaps:
+    []
+  Name: K_HangingCardigan
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c444bb83-61f9-4ffa-71f2-6c513187e9d1
+  Components:
+    []
+- !<SceneObject/e889f9ec-eb05-4ed5-6b03-9048ba7849cb>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f205beec-fcff-4a64-7a9c-dcf6fba0dbf3
+  Components:
+    []
+- !<SceneObject/f205beec-fcff-4a64-7a9c-dcf6fba0dbf3>
+  PrefabRemaps:
+    []
+  Name: K_HangingCardigan
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 659c1f02-66fc-4c8f-73fb-9594d44925ad
+    - !<own> ae618bd1-9d49-4ad3-4747-3d84486ab079
+    - !<own> 0d2671f4-86da-4fd2-6334-5d0f674fd73c
+    - !<own> b8be66a6-5652-4442-6899-bfdfb5f5d469

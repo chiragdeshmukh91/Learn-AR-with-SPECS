@@ -1,0 +1,153 @@
+- !<AssetImportMetadata/728dc68f-4338-4b93-aab5-45c280279829>
+  ImportedAssetIds:
+    .hidden/K_Glass: !<reference> 558a901b-c0ba-4e3e-ab23-e9d96473eb61
+    26ba073d67b9d0dd: !<reference> 8efbab68-ce66-454f-b899-54dd349057f5
+    4b1f6a0de3c64af9: !<reference> 67d4b74e-1a62-4deb-b926-0ac240988ac4
+    88ab437fd121cc69: !<reference> 0f0c93be-ab7f-44ec-b4c1-241c443d3463
+    8c2c6f3cf8d060fd: !<reference> 9e5d0a67-6d30-4af9-b457-c56de470d790
+    Materials/K_Glass: !<reference> 63da6dd6-269b-4df0-87b1-ba2d22d855b2
+    Materials/K_Glass|K_Glass|GraphPassInfo: !<reference> e94829ff-288c-4f57-af59-0812e6ccb3eb
+    Materials/K_Water: !<reference> e91a7391-2e58-4ad1-8a42-f03b3c075a7a
+    Materials/K_Water|K_Water|GraphPassInfo: !<reference> 28b982eb-50e8-4dca-a2a2-b43e42aff59f
+    Meshes/K_WaterGlass: !<reference> 74876f76-cdbc-4135-82d8-5fbe9d95c2bd
+    Meshes/K_WaterGlass1: !<reference> 43ca31fa-deb9-435a-88d7-e66006820c4a
+    Scene: !<reference> 9b2301eb-af33-4893-b745-f87bf1b6eb90
+    e7faf25f8a25ea72: !<reference> ef125779-60c0-4ad4-81e9-2da9cfccee43
+    ee9d2471cafcbee5: !<reference> eb6434b3-deb5-461e-a8d5-e68badd2a875
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 9b2301eb-af33-4893-b745-f87bf1b6eb90
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 7e05d4ee-85f1-4abe-b539-e724110fc1ab
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/0f0c93be-ab7f-44ec-4b3e-dbe3bbc2cb9c>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9e5d0a67-6d30-4af9-4ba8-3a921b8f286f
+  Components:
+    []
+- !<RenderMeshVisual/67d4b74e-1a62-4deb-46d9-f53dbf67753b>
+  PrefabRemaps:
+    []
+  Name: K_WaterGlass
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e91a7391-2e58-4ad1-8a42-f03b3c075a7a
+  Mesh: !<reference> 43ca31fa-deb9-435a-88d7-e66006820c4a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/7e05d4ee-85f1-4abe-b539-e724110fc1ab>
+  Prototype: !<ObjectOwner/87219bb5-619e-4452-9b41-832e5da95822>
+    PackagePath: ""
+    objects:
+      - !<own> 8efbab68-ce66-454f-4766-ab22cb6fa80a
+- !<SceneObject/8efbab68-ce66-454f-4766-ab22cb6fa80a>
+  PrefabRemaps:
+    []
+  Name: K_WaterGlass
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0f0c93be-ab7f-44ec-4b3e-dbe3bbc2cb9c
+  Components:
+    []
+- !<SceneObject/9e5d0a67-6d30-4af9-4ba8-3a921b8f286f>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ef125779-60c0-4ad4-7e16-d256303311bc
+  Components:
+    []
+- !<RenderMeshVisual/eb6434b3-deb5-461e-572a-1974522d578a>
+  PrefabRemaps:
+    []
+  Name: K_WaterGlass
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 63da6dd6-269b-4df0-87b1-ba2d22d855b2
+  Mesh: !<reference> 74876f76-cdbc-4135-82d8-5fbe9d95c2bd
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/ef125779-60c0-4ad4-7e16-d256303311bc>
+  PrefabRemaps:
+    []
+  Name: K_WaterGlass
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> eb6434b3-deb5-461e-572a-1974522d578a
+    - !<own> 67d4b74e-1a62-4deb-46d9-f53dbf67753b

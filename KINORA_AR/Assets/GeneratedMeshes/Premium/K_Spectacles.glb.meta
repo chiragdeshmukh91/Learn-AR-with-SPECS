@@ -1,0 +1,153 @@
+- !<AssetImportMetadata/0636ef36-a11d-456e-985a-5fc63e37cd5c>
+  ImportedAssetIds:
+    .hidden/K_Lens: !<reference> 6b7d410f-ad1a-4aee-8777-65ea010ab56a
+    19c3aad787874dbe: !<reference> 6b0cafc4-fc23-4f76-a9d5-7cadabab30e7
+    26ba073d67b9d0dd: !<reference> 28e9a018-264e-4136-9e25-1e8026e8dcd0
+    3a8d3aeefaa59668: !<reference> e15d4ac5-3346-4380-a100-fbafc7a9cfeb
+    88ab437fd121cc69: !<reference> 4220e6c0-3aff-4b97-afc6-098a26098c24
+    8c2c6f3cf8d060fd: !<reference> a8d50fcf-4200-4682-827d-8ca2057acd6e
+    Materials/K_Lens: !<reference> 7178caad-c81d-4c2e-8866-e8412385eb3e
+    Materials/K_Lens|K_Lens|GraphPassInfo: !<reference> 97d609a7-224d-4fe3-9ed0-14690c3f6680
+    Materials/K_Tortoise: !<reference> 2a0f49b4-8aa1-4c64-a5a2-2d42e7c35846
+    Materials/K_Tortoise|K_Tortoise|GraphPassInfo: !<reference> 7ed032be-f149-4004-88ee-528bf3e44dd0
+    Meshes/K_Spectacles: !<reference> de379542-d52c-4a1b-b08d-920cfe80833f
+    Meshes/K_Spectacles1: !<reference> 62f8f509-451b-4ee3-87f1-286a70ab3ce6
+    Scene: !<reference> f4ea56de-d861-44dc-89fb-25cbb41ff10a
+    b6e67eb6a6cf1093: !<reference> 462fdfd9-6fd4-4728-9617-6900ebf79fd3
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> f4ea56de-d861-44dc-89fb-25cbb41ff10a
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 8468bbcc-c1e2-47ab-8463-da835ef4bf3a
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/28e9a018-264e-4136-61da-e17fd917232f>
+  PrefabRemaps:
+    []
+  Name: K_Spectacles
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4220e6c0-3aff-4b97-5039-f675d9f673db
+  Components:
+    []
+- !<SceneObject/4220e6c0-3aff-4b97-5039-f675d9f673db>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a8d50fcf-4200-4682-7d82-735dfa853291
+  Components:
+    []
+- !<SceneObject/462fdfd9-6fd4-4728-69e8-96ff1408602c>
+  PrefabRemaps:
+    []
+  Name: K_Spectacles
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e15d4ac5-3346-4380-5eff-045038563014
+    - !<own> 6b0cafc4-fc23-4f76-562a-83525454cf18
+- !<RenderMeshVisual/6b0cafc4-fc23-4f76-562a-83525454cf18>
+  PrefabRemaps:
+    []
+  Name: K_Spectacles
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7178caad-c81d-4c2e-8866-e8412385eb3e
+  Mesh: !<reference> 62f8f509-451b-4ee3-87f1-286a70ab3ce6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/8468bbcc-c1e2-47ab-8463-da835ef4bf3a>
+  Prototype: !<ObjectOwner/f3176c64-f6b2-47fa-82b1-6bbd765bc7ab>
+    PackagePath: ""
+    objects:
+      - !<own> 28e9a018-264e-4136-61da-e17fd917232f
+- !<SceneObject/a8d50fcf-4200-4682-7d82-735dfa853291>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 462fdfd9-6fd4-4728-69e8-96ff1408602c
+  Components:
+    []
+- !<RenderMeshVisual/e15d4ac5-3346-4380-5eff-045038563014>
+  PrefabRemaps:
+    []
+  Name: K_Spectacles
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2a0f49b4-8aa1-4c64-a5a2-2d42e7c35846
+  Mesh: !<reference> de379542-d52c-4a1b-b08d-920cfe80833f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

@@ -1,0 +1,178 @@
+- !<AssetImportMetadata/b79f77fa-0120-4562-a6b6-dd1aee34a444>
+  ImportedAssetIds:
+    .hidden/K_Bristle: !<reference> f880800e-54a3-4276-ad50-7944a901e572
+    013302588ce16547: !<reference> 764f7209-18eb-4dbf-8e04-5d02eaaa16cd
+    26ba073d67b9d0dd: !<reference> ef367d70-fd89-4c33-91a2-194d2e38d373
+    55b2f517953ded06: !<reference> b51efa4f-aaf5-40fe-80af-842eb7b7d018
+    64ece2fb19ab3df8: !<reference> 5b064962-723d-4ac8-b735-c6ba8872ab30
+    88ab437fd121cc69: !<reference> 9236388e-57dc-4cf1-807e-4991f3092922
+    8c2c6f3cf8d060fd: !<reference> 7bf7fe2a-a778-491f-af1b-51a8df7f392b
+    Materials/K_Bristle: !<reference> fb392f5b-4727-4102-bf4b-860c9c81588c
+    Materials/K_Bristle|K_Bristle|GraphPassInfo: !<reference> 8d0f54d7-33f1-4010-94cf-731ea6a9358c
+    Materials/K_Ceramic: !<reference> 6277b5a2-3708-4342-a761-2f367c8f4688
+    Materials/K_Ceramic|K_Ceramic|GraphPassInfo: !<reference> 73d10bf8-d21f-4290-952f-2950bc81e8c0
+    Materials/K_Oak: !<reference> 7acb960e-bf49-4c7e-8f95-b5fb9b343e8c
+    Materials/K_Oak|K_Oak|GraphPassInfo: !<reference> 1d4f7fac-7d67-4acf-88ac-08af8bbb2d84
+    Meshes/K_Hairbrush: !<reference> 04866608-3d65-4ffc-ae5a-2b4fe9b53b89
+    Meshes/K_Hairbrush1: !<reference> 8af72f80-a61e-4c56-852c-9b4dc6c926b1
+    Meshes/K_Hairbrush2: !<reference> 69c65bfe-2ee2-473d-9f24-55166e7e611b
+    Scene: !<reference> a2f9160b-cfd8-42f2-b01d-08e631c6b559
+    eb8fde39b1184588: !<reference> 9c3df72a-6de2-4784-a4a4-d2288203389e
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> a2f9160b-cfd8-42f2-b01d-08e631c6b559
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 230da962-726c-4bc0-bf43-598ab446f8d9
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<ObjectPrefabAssetData/230da962-726c-4bc0-bf43-598ab446f8d9>
+  Prototype: !<ObjectOwner/82787f2e-4fe3-4531-a3c8-406d355938e8>
+    PackagePath: ""
+    objects:
+      - !<own> ef367d70-fd89-4c33-6e5d-e6b2d1c72c8c
+- !<RenderMeshVisual/5b064962-723d-4ac8-48ca-3945778d54cf>
+  PrefabRemaps:
+    []
+  Name: K_Hairbrush
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6277b5a2-3708-4342-a761-2f367c8f4688
+  Mesh: !<reference> 69c65bfe-2ee2-473d-9f24-55166e7e611b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/764f7209-18eb-4dbf-71fb-a2fd1555e932>
+  PrefabRemaps:
+    []
+  Name: K_Hairbrush
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fb392f5b-4727-4102-bf4b-860c9c81588c
+  Mesh: !<reference> 8af72f80-a61e-4c56-852c-9b4dc6c926b1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/7bf7fe2a-a778-491f-50e4-ae572080c6d4>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9c3df72a-6de2-4784-5b5b-2dd77dfcc761
+  Components:
+    []
+- !<SceneObject/9236388e-57dc-4cf1-7f81-b66e0cf6d6dd>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7bf7fe2a-a778-491f-50e4-ae572080c6d4
+  Components:
+    []
+- !<SceneObject/9c3df72a-6de2-4784-5b5b-2dd77dfcc761>
+  PrefabRemaps:
+    []
+  Name: K_Hairbrush
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b51efa4f-aaf5-40fe-7f50-7bd148482fe7
+    - !<own> 764f7209-18eb-4dbf-71fb-a2fd1555e932
+    - !<own> 5b064962-723d-4ac8-48ca-3945778d54cf
+- !<RenderMeshVisual/b51efa4f-aaf5-40fe-7f50-7bd148482fe7>
+  PrefabRemaps:
+    []
+  Name: K_Hairbrush
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7acb960e-bf49-4c7e-8f95-b5fb9b343e8c
+  Mesh: !<reference> 04866608-3d65-4ffc-ae5a-2b4fe9b53b89
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/ef367d70-fd89-4c33-6e5d-e6b2d1c72c8c>
+  PrefabRemaps:
+    []
+  Name: K_Hairbrush
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9236388e-57dc-4cf1-7f81-b66e0cf6d6dd
+  Components:
+    []
