@@ -1,0 +1,132 @@
+- !<AssetImportMetadata/63cf9f8c-b662-4fc9-90d8-27524525a0e3>
+  ImportedAssetIds:
+    .hidden/Hairbrush_birch: !<reference> 5380604c-1f16-41f7-a0f1-88993e0e19c2
+    26ba073d67b9d0dd: !<reference> 696f3193-b0ca-4183-9eac-3b62f0b6292d
+    5ecee1166ae1b113: !<reference> 5de2f8ff-9314-4f47-a3ed-e2383ca45528
+    88ab437fd121cc69: !<reference> 1e69de2b-75a0-428b-a4da-c72d2b474c29
+    8c2c6f3cf8d060fd: !<reference> 2e9915e4-413a-463c-9e12-761ba3ee07dd
+    94d9a8ff76978e8b: !<reference> c121fde7-e6e7-4c50-985b-05d642c1112b
+    Materials/Hairbrush_birch: !<reference> 41176b8f-6c3d-424b-bd63-22097667837b
+    Materials/Hairbrush_birch|Hairbrush_birch|GraphPassInfo: !<reference> 09dd8288-2918-434d-9b75-b34aa37e3bdd
+    Materials/Hairbrush_cream: !<reference> 118e2bca-6528-4acd-b725-fae0be44b1f4
+    Materials/Hairbrush_cream|Hairbrush_cream|GraphPassInfo: !<reference> cbad7cc2-8986-4c77-bbc0-9184ce7656b0
+    Meshes/Hairbrush: !<reference> 31edf573-96a0-4054-ae25-ef21ec780868
+    Meshes/Hairbrush1: !<reference> 04135562-d7c7-44f9-bdc4-f4653c0a2086
+    Scene: !<reference> 9bd5c81e-d2cc-42a9-92be-bb20927973e9
+    fb3d41a241631ee6: !<reference> 635cf4b8-f5e6-46e4-9eb8-b8ddbdd5ca6c
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 9bd5c81e-d2cc-42a9-92be-bb20927973e9
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 6621f96b-9897-4b39-8c90-5955de9836d1
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/1e69de2b-75a0-428b-5b25-38d2d4b8b3d6>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2e9915e4-413a-463c-61ed-89e45c11f822
+  Components:
+    []
+- !<SceneObject/2e9915e4-413a-463c-61ed-89e45c11f822>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5cea8da7-9c4a-46fa-568e-b542e0ca6e45
+  Components:
+    []
+- !<SceneObject/5cea8da7-9c4a-46fa-568e-b542e0ca6e45>
+  PrefabRemaps:
+    []
+  Name: geometry_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e30a32f1-aee4-40f4-6096-9431e18c4830
+- !<ObjectPrefabAssetData/6621f96b-9897-4b39-8c90-5955de9836d1>
+  Prototype: !<ObjectOwner/306acbc5-481c-40ba-836c-5327290189d1>
+    PackagePath: ""
+    objects:
+      - !<own> 696f3193-b0ca-4183-6153-c49d0f49d6d2
+- !<SceneObject/696f3193-b0ca-4183-6153-c49d0f49d6d2>
+  PrefabRemaps:
+    []
+  Name: Hairbrush
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1e69de2b-75a0-428b-5b25-38d2d4b8b3d6
+  Components:
+    []
+- !<RenderMeshVisual/e30a32f1-aee4-40f4-6096-9431e18c4830>
+  PrefabRemaps:
+    []
+  Name: ""
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    []
+  Mesh: !<reference> 395a7068-ad31-4177-b3ce-7e97b25e3748
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

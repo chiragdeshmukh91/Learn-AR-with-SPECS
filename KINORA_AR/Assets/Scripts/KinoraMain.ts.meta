@@ -1,0 +1,68 @@
+- !<AssetImportMetadata/9f5d358d-00c6-4a8d-970a-463c0da28287>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> f3cc4ca4-138c-4f2f-b166-9446685a1a37
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> f3cc4ca4-138c-4f2f-b166-9446685a1a37
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> db7e252d-441d-42ec-9d20-529b6a97cbb9
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/db7e252d-441d-42ec-9d20-529b6a97cbb9>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 37ae3414-2873-4f27-95ba-86b07ebb859e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audio: false
+    cardFollower: false
+    debugColliders: false
+    directionCue: false
+    directionUI: false
+    mainCard: false
+    markers: false
+    stationUI: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - debugColliders: false
+      mainCard: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      stationUI: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      directionUI: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      markers: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      directionCue: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      cardFollower: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      audio: !<MappingBased.AssignableType_7> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input bool debugColliders {"hint":"Wireframe every collider (takes effect on preview restart)"}'
+    - '// @input AssignableType_1 mainCard {"hint":"KinoraMainCardUI on MainCardAnchor"}'
+    - '// @input AssignableType_2 stationUI {"hint":"KinoraStationUI (status label + info card)"}'
+    - '// @input AssignableType_3 directionUI {"hint":"KinoraDirectionUI on DirectionPrompt"}'
+    - '// @input AssignableType_4 markers {"hint":"KinoraStationMarkers on StationAnchors"}'
+    - '// @input AssignableType_5 directionCue {"hint":"KinoraDirectionCue on DirectionCue"}'
+    - '// @input AssignableType_6 cardFollower {"hint":"KinoraCardFollower on MainCardAnchor"}'
+    - '// @input AssignableType_7 audio {"hint":"KinoraAudio on KINORA"}'

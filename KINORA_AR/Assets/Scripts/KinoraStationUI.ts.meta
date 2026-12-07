@@ -1,0 +1,65 @@
+- !<AssetImportMetadata/552609a9-75d4-4034-a6ee-461d1dca566e>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 9102ff5e-97d7-496d-bdcb-1b4d8c0f342b
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 9102ff5e-97d7-496d-bdcb-1b4d8c0f342b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 257fca94-b5a5-49f5-ba35-f85f1621be64
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/257fca94-b5a5-49f5-ba35-f85f1621be64>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 1e7fdb6e-ac7e-4e61-960a-2b8b4c0c7ee6
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    autoHideSec: false
+    confirmColor: false
+    infoCardHeightCm: false
+    infoCardRoot: false
+    infoCardWidthCm: false
+    pendingColor: false
+    statusLabelRoot: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - statusLabelRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      infoCardRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      infoCardWidthCm: !<float> 0.000000
+      infoCardHeightCm: !<float> 0.000000
+      confirmColor: !<Vec4> {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+      pendingColor: !<Vec4> {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+      autoHideSec: !<float> 0.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - "// @input SceneObject statusLabelRoot {\"hint\":\"Scene-authored host for the medication status pill (fallback: name search 'StatusLabel_Medication').\"}"
+    - "// @input SceneObject infoCardRoot {\"hint\":\"Scene-authored host for the checkmark info card (fallback: name search 'CheckmarkInfoCard').\"}"
+    - '// @input float infoCardWidthCm {"hint":"Info card width in cm (<= 0 uses 14)."}'
+    - '// @input float infoCardHeightCm {"hint":"Info card height in cm (<= 0 uses 8)."}'
+    - '// @input vec4 confirmColor {"widget":"color"}'
+    - '// @input vec4 pendingColor {"widget":"color"}'
+    - '// @input float autoHideSec {"hint":"Seconds before the info card hides itself. 0 disables auto-hide; negative uses 5."}'

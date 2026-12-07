@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/ce60ff30-00c6-4f83-98c8-6fb47f40996f>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 9815ecc8-d5cd-4c10-b754-20eeadb5419a
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 9815ecc8-d5cd-4c10-b754-20eeadb5419a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> c9b4147a-7c4e-4fa0-9c09-7cd81e901c2d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/c9b4147a-7c4e-4fa0-9c09-7cd81e901c2d>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 36867e84-ccf0-4c09-b2cc-b9f76091b79c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    promptHeightCm: false
+    promptWidthCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - promptWidthCm: !<float> 0.000000
+      promptHeightCm: !<float> 0.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float promptWidthCm {"hint":"Prompt pill width in cm (<= 0 uses 18)"}'
+    - '// @input float promptHeightCm {"hint":"Prompt pill height in cm (<= 0 uses 3)"}'

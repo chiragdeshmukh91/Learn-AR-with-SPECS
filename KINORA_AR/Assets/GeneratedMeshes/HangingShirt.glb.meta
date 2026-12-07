@@ -1,0 +1,136 @@
+- !<AssetImportMetadata/01162ad7-97e0-42a4-8bb1-fff9a2c165d1>
+  ImportedAssetIds:
+    .hidden/HangingShirt_birch: !<reference> 4b9c13a0-e2b3-4906-8a7f-699c989d48fc
+    078ae7c770db7086: !<reference> fc7cf0e7-7da1-441b-8ca9-6705805555d1
+    26ba073d67b9d0dd: !<reference> 1603d7a3-e721-4a24-8647-0b3a8b27158d
+    366f466264e66910: !<reference> dfc6dca4-1157-4aa4-8d79-fffbb46c4f15
+    88ab437fd121cc69: !<reference> bc926505-476d-42ed-929c-fed22ef9acdf
+    8c2c6f3cf8d060fd: !<reference> f4c4e746-604e-4d23-ad76-554970d164b7
+    Materials/HangingShirt_birch: !<reference> 8d939152-7c3c-4cf3-a0e9-eade3e2b7bed
+    Materials/HangingShirt_birch|HangingShirt_birch|GraphPassInfo: !<reference> e3e3600c-8c46-4344-beaf-b6b236469549
+    Materials/HangingShirt_offwhite: !<reference> b70eacb0-e253-4915-8761-8b43068f07a1
+    Materials/HangingShirt_offwhite|HangingShirt_offwhite|GraphPassInfo: !<reference> 664fd7d8-bdef-4a44-8ea5-f4aa150b83ba
+    Materials/HangingShirt_paleblue: !<reference> 5562230f-172c-4b54-8b17-fda9940d1868
+    Materials/HangingShirt_paleblue|HangingShirt_paleblue|GraphPassInfo: !<reference> 7244355c-2448-4c12-ad7e-aca0d1d1892d
+    Meshes/HangingShirt: !<reference> f4bef443-ff1d-4bf2-ba46-7b7ac4fcb0ff
+    Meshes/HangingShirt1: !<reference> dafc4737-86a5-4356-abc7-98abf7a7b632
+    Meshes/HangingShirt2: !<reference> 3a7afde6-7b91-41a9-bf97-c5c1a2a63aea
+    Scene: !<reference> 35622727-093c-479e-811b-4d4c702b49c5
+    ea0c11cabfb65e9b: !<reference> 9b205ac7-55a1-4d1e-94ea-7222c46c68c7
+    fd5bd8167b978bb2: !<reference> 98063062-3b64-4658-a2dc-933a4fa482f2
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 35622727-093c-479e-811b-4d4c702b49c5
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 237691a1-a9c0-40ca-aa18-6472851c715d
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/1603d7a3-e721-4a24-79b8-f4c574d8ea72>
+  PrefabRemaps:
+    []
+  Name: HangingShirt
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> bc926505-476d-42ed-6d63-012dd1065320
+  Components:
+    []
+- !<ObjectPrefabAssetData/237691a1-a9c0-40ca-aa18-6472851c715d>
+  Prototype: !<ObjectOwner/f01b18c4-c225-4218-8606-20af9c00665e>
+    PackagePath: ""
+    objects:
+      - !<own> 1603d7a3-e721-4a24-79b8-f4c574d8ea72
+- !<RenderMeshVisual/9ab673c6-ec92-4c5a-70f1-7c1b43171f0b>
+  PrefabRemaps:
+    []
+  Name: ""
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    []
+  Mesh: !<reference> bb8218d5-e214-40c2-9976-35409ea606e4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/bc926505-476d-42ed-6d63-012dd1065320>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f4c4e746-604e-4d23-5289-aab68f2e9b48
+  Components:
+    []
+- !<SceneObject/d4724a09-e4b6-4ca3-47b0-fa9704fa6ddc>
+  PrefabRemaps:
+    []
+  Name: geometry_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9ab673c6-ec92-4c5a-70f1-7c1b43171f0b
+- !<SceneObject/f4c4e746-604e-4d23-5289-aab68f2e9b48>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d4724a09-e4b6-4ca3-47b0-fa9704fa6ddc
+  Components:
+    []

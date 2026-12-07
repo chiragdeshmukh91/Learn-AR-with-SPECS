@@ -1,0 +1,71 @@
+- !<AssetImportMetadata/91e41bf3-0bd4-40d0-ad31-103d7b23b394>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 15c5dd01-4d93-47d4-b904-64ebd003f230
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 15c5dd01-4d93-47d4-b904-64ebd003f230
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> a6832e29-8c1e-486c-852a-dc02cc7f5788
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/a6832e29-8c1e-486c-852a-dc02cc7f5788>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 66f8682c-58bc-400c-93cd-415e5430224c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    buttonHeightCm: false
+    cardHeightCm: false
+    cardWidthCm: false
+    finishCard: false
+    greetingCard: false
+    helpCard: false
+    medicationCard: false
+    taskCard: false
+    waitCard: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - greetingCard: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      taskCard: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      medicationCard: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      waitCard: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      helpCard: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      finishCard: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cardWidthCm: !<float> 20.000000
+      cardHeightCm: !<float> 14.000000
+      buttonHeightCm: !<float> 5.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject greetingCard {"hint":"Optional; falls back to a recursive name search for GreetingCard."}'
+    - '// @input SceneObject taskCard {"hint":"Optional; falls back to a recursive name search for TaskCard."}'
+    - '// @input SceneObject medicationCard {"hint":"Optional; falls back to a recursive name search for MedicationCard."}'
+    - '// @input SceneObject waitCard {"hint":"Optional; falls back to a recursive name search for WaitCard."}'
+    - '// @input SceneObject helpCard {"hint":"Optional; falls back to a recursive name search for HelpCard."}'
+    - '// @input SceneObject finishCard {"hint":"Optional; falls back to a recursive name search for FinishCard."}'
+    - '// @input float cardWidthCm = 20 {"hint":"Card width in cm (<= 0 uses 20)."}'
+    - '// @input float cardHeightCm = 14 {"hint":"Card height in cm (<= 0 uses 14)."}'
+    - '// @input float buttonHeightCm = 5 {"hint":"Button height in cm (never below 5)."}'

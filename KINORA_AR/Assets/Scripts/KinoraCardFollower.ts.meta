@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/f70f30c3-3535-4f15-9242-1a3da2d04c22>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 8fa9ef65-7572-4e90-ab40-aec8be0cdfd8
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 8fa9ef65-7572-4e90-ab40-aec8be0cdfd8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> e6e80ec6-efa7-4522-920e-7d2800089941
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/e6e80ec6-efa7-4522-920e-7d2800089941>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 5bb7519b-90a5-4ce3-8660-2c82993b85d4
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    belowEyeCm: false
+    cameraObject: false
+    distanceCm: false
+    glideSec: false
+    recenterAngleDeg: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      distanceCm: !<float> 60.000000
+      belowEyeCm: !<float> 18.000000
+      recenterAngleDeg: !<float> 25.000000
+      glideSec: 0.500000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject cameraObject {"hint":"Camera Object (DeviceTracking World)"}'
+    - '// @input float distanceCm = 60 {"hint":"Card distance in front of the eye (cm)"}'
+    - '// @input float belowEyeCm = 18 {"hint":"Card drop below eye height (cm)"}'
+    - '// @input float recenterAngleDeg = 25 {"hint":"Yaw angle that triggers a re-center (deg)"}'
+    - '// @input float glideSec = 0.5 {"hint":"Re-center glide duration (s)"}'

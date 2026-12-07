@@ -1,0 +1,92 @@
+- !<AssetImportMetadata/b53b1cbc-79b5-421d-a506-42304fb1381b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 232b94f5-8470-45ed-96fd-7633910c282c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 232b94f5-8470-45ed-96fd-7633910c282c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 6625c411-0b77-45d3-ab4c-10aa5da85cc7
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/6625c411-0b77-45d3-ab4c-10aa5da85cc7>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: c2e0b3eb-0212-4847-8f8d-e298613464bf
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    checkmarkColliderCm: false
+    checkmarkCombHair: false
+    checkmarkGetDressed: false
+    checkmarkGlasses: false
+    checkmarkMedication: false
+    cueCombHair: false
+    cueFadeSec: false
+    cueGetDressed: false
+    cueGlasses: false
+    cueMedication: false
+    infoAnchorCombHair: false
+    infoAnchorGetDressed: false
+    infoAnchorGlasses: false
+    infoAnchorMedication: false
+    infoCardAutoHideSec: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cueMedication: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cueCombHair: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cueGlasses: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cueGetDressed: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      checkmarkMedication: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      checkmarkCombHair: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      checkmarkGlasses: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      checkmarkGetDressed: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      infoAnchorMedication: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      infoAnchorCombHair: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      infoAnchorGlasses: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      infoAnchorGetDressed: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      checkmarkColliderCm: !<float> 12.000000
+      infoCardAutoHideSec: !<float> 5.000000
+      cueFadeSec: 0.600000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject cameraObject {"hint":"Camera Object"}'
+    - // @input SceneObject cueMedication
+    - // @input SceneObject cueCombHair
+    - // @input SceneObject cueGlasses
+    - // @input SceneObject cueGetDressed
+    - // @input SceneObject checkmarkMedication
+    - // @input SceneObject checkmarkCombHair
+    - // @input SceneObject checkmarkGlasses
+    - // @input SceneObject checkmarkGetDressed
+    - // @input SceneObject infoAnchorMedication
+    - // @input SceneObject infoAnchorCombHair
+    - // @input SceneObject infoAnchorGlasses
+    - // @input SceneObject infoAnchorGetDressed
+    - '// @input float checkmarkColliderCm = 12 {"hint":"Checkmark click box (cm)"}'
+    - '// @input float infoCardAutoHideSec = 5 {"hint":"Seconds before an open info card auto-hides"}'
+    - '// @input float cueFadeSec = 0.6 {"hint":"Cue fade duration (s)"}'

@@ -1,0 +1,3153 @@
+- !<Scene/0a1ccb1a-fe88-4fbb-9883-e3af3c75fd99>
+  PackagePath: ""
+  objects:
+    - !<own> 4a08ebf7-043a-4c6c-8fef-5697fe64a8e5
+    - !<own> 0005641c-028d-459a-0000-000000014b4d
+    - !<own> cc2a6c06-c10e-42c6-a9d8-ae0e5bb62a00
+    - !<own> 698d2576-46e0-46d2-bce4-d318f1cf4be2
+    - !<own> f660f9e0-854d-4b3f-9eb7-9a1df1215ceb
+    - !<own> dc383f60-012a-4fbf-928b-54321c517036
+    - !<own> 16e90e65-3b8e-4c11-afaa-f67317d54ed8
+    - !<own> d2bd2cad-aa50-459f-8aba-f72d4623909f
+  layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
+    userLayers:
+      []
+  RenderOutput: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
+  RenderPreviewOutput: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  HiddenInCaptureLayers: 0
+  HiddenInDisplayLayers: 0
+  PrefabPreviewEnvironmentInitialized: false
+  PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/00000000-0000-0065-0000-000000000064>
+  PrefabRemaps:
+    []
+  Name: Camera Object
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 00000000-0000-0065-0000-000000000065
+    - !<own> 569d4d6a-3537-43df-bf20-d9a5c35d73c3
+- !<Camera/00000000-0000-0065-0000-000000000065>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 1.000000
+  CameraType: Perspective
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/0005641c-028d-459a-0000-000000014b4d>
+  PrefabRemaps:
+    []
+  Name: Lighting
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 00056e79-b066-62ca-0000-000000001406
+    - !<own> 0005641c-028d-4630-0000-000000014b56
+  Components:
+    []
+- !<SceneObject/0005641c-028d-4630-0000-000000014b56>
+  PrefabRemaps:
+    []
+  Name: Light
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 40.000000, y: 85.000000, z: 20.000000}
+    Rotation: {x: 70.000000, y: 10.000000, z: 150.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0005641c-028d-463e-0000-000000014b59
+- !<LightSource/0005641c-028d-463e-0000-000000014b59>
+  PrefabRemaps:
+    []
+  Name: Light Source
+  Enabled: true
+  renderLayer: 1310719
+  LightType: Directional
+  Intensity: 1.000000
+  ShadowDensity: 0.440000
+  ShadowBlurRadius: 4.000000
+  ShadowTextureSize: 512
+  AutoLightSourcePosition: true
+  AutoShadowFrustumSize: true
+  AutoShadowFrustumSizeExtend: 2.000000
+  ShadowFrustumSize: 30.000000
+  ShadowFrustumNearClipPlane: 1.000000
+  ShadowFrustumFarClipPlane: 1000.000000
+  UseEnvMapFromCamera: false
+  EnvMapFromCameraMode: Auto
+  EstimationSharpness: 1.000000
+  EnvMapExposure: 1.000000
+  EnvMapRotation: 0.000000
+  DiffuseEnvTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  SpecularEnvTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  SpecularCubemapTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Color: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+  DynamicEnvInputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  InnerConeAngle: 0.000000
+  OuterConeAngle: 45.000000
+  FalloffType: None
+  FalloffRange: .inf
+  ShadowType: None
+- !<SceneObject/00056e79-b066-62ca-0000-000000001406>
+  PrefabRemaps:
+    []
+  Name: Envmap
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 65.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 00056e79-b066-62f1-0000-000000001409
+- !<LightSource/00056e79-b066-62f1-0000-000000001409>
+  PrefabRemaps:
+    []
+  Name: Light Source
+  Enabled: true
+  renderLayer: 1310719
+  LightType: EnvMap
+  Intensity: 1.000000
+  ShadowDensity: 1.000000
+  ShadowBlurRadius: 0.000000
+  ShadowTextureSize: 512
+  AutoLightSourcePosition: false
+  AutoShadowFrustumSize: false
+  AutoShadowFrustumSizeExtend: 2.000000
+  ShadowFrustumSize: 30.000000
+  ShadowFrustumNearClipPlane: 1.000000
+  ShadowFrustumFarClipPlane: 1000.000000
+  UseEnvMapFromCamera: false
+  EnvMapFromCameraMode: Auto
+  EstimationSharpness: 1.000000
+  EnvMapExposure: 1.000000
+  EnvMapRotation: 0.000000
+  DiffuseEnvTexture: !<reference> 2013a19b-93c1-4f21-b7ea-876a33550c7b
+  SpecularEnvTexture: !<reference> d795fd46-e16b-4cb9-8dfb-4ef227298f7a
+  SpecularCubemapTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Color: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+  DynamicEnvInputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  InnerConeAngle: 0.000000
+  OuterConeAngle: 45.000000
+  FalloffType: None
+  FalloffRange: .inf
+  ShadowType: None
+- !<RenderMeshVisual/01a86264-fac8-49fa-a3cb-09c0d8ba54eb>
+  PrefabRemaps:
+    []
+  Name: HangingTrousers
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 23d86093-55dd-43c2-ab84-4e3c7b846131
+  Mesh: !<reference> f2bc622b-055c-43f5-b647-a3b026b83534
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/0262a22a-8fcc-473f-99cf-3e59db3d24cc>
+  PrefabRemaps:
+    - 0262a22a-8fcc-473f-99cf-3e59db3d24cc: 6fe9e55b-820d-4679-6475-d186f5e4b77e
+    - 136477b6-5eb0-49b9-b1c1-e6c0a15c6fe2: 9301a045-401e-4f8c-4930-ec502c52d91b
+    - 16f78483-f59f-4bf8-aefe-548f426599cc: 6a4b8d25-d104-4c88-6241-11e5f241c0e2
+    - 7ec99320-c318-45bf-b0b9-68804a7052e3: b0c96678-3f1e-4d08-6459-335946170e72
+    - cb84f1ac-03f3-4223-85f6-2c3d9d19b7c7: d14c6be9-a85f-45dd-463b-9c066fa7060b
+  Name: BedsideTableMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cb84f1ac-03f3-4223-85f6-2c3d9d19b7c7
+  Components:
+    []
+- !<SceneObject/03812900-d978-4faf-b343-a52acf628ddb>
+  PrefabRemaps:
+    []
+  Name: Wardrobe
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 84460282-fd8a-47a1-bfad-34ecde4a6113
+    - !<own> 446510b0-85cf-4ba6-8b49-d172b1febc7e
+- !<SceneObject/0ab70adb-d47c-4d8a-bb7f-edd297eaeeba>
+  PrefabRemaps:
+    - 0ab70adb-d47c-4d8a-bb7f-edd297eaeeba: 1001bd6e-ba63-484f-40d7-9bb8341f57b1
+    - 1fb5f707-e8a5-4999-a044-52faa04078fe: 3a20dec1-6bfd-46a3-758a-74820aa7839c
+    - b8690353-5551-4c02-98f3-8a46623538c1: e5e8abca-b5a6-463b-5b6e-53e2e21881c9
+    - cdfd493c-bba0-412c-9cc2-3ca48000e063: f5f62182-8dbb-42dd-60a3-d24f9037975c
+    - d5d51daa-c289-4ea2-9859-22f52ba7faae: 0fe55e71-9434-4163-62b9-f02235f7a5af
+  Name: SpectaclesMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cdfd493c-bba0-412c-9cc2-3ca48000e063
+  Components:
+    []
+- !<SceneObject/0b5e123e-14a6-4c72-a946-fae4b3f5a791>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c35b95aa-ade7-4a78-a170-554b25fd9807
+  Components:
+    []
+- !<RenderMeshVisual/0d3b05de-86f0-4e47-957c-cc75adf3dd98>
+  PrefabRemaps:
+    []
+  Name: Mirror
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> bac373c0-faa6-4a66-adbe-ce99adc1ca37
+  Mesh: !<reference> fdf6281d-e637-4108-a766-b09555829660
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/0d61b187-5a6a-4403-94fd-c47e5b32de4a>
+  PrefabRemaps:
+    []
+  Name: WaitCard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<ScriptComponent/0e56e8b9-9fe1-4d79-add4-efdf751262ce>
+  PrefabRemaps:
+    []
+  Name: KinoraStationLayout
+  Enabled: true
+  ScriptAsset: !<reference> 2642985d-f110-4868-9373-fc6c24de8ffc
+  ScriptInputsDefault:
+    medicationCenterCm: true
+    medicationYawDeg: true
+    personalCareCenterCm: true
+    personalCareYawDeg: true
+    clothingCenterCm: true
+    clothingYawDeg: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      medicationCenterCm: !<Vec3> {x: 55.000000, y: 0.000000, z: -55.000000}
+      medicationYawDeg: !<float> 0.000000
+      personalCareCenterCm: !<Vec3> {x: -70.000000, y: 0.000000, z: 0.000000}
+      personalCareYawDeg: !<float> 90.000000
+      clothingCenterCm: !<Vec3> {x: -35.000000, y: 0.000000, z: -80.000000}
+      clothingYawDeg: !<float> 0.000000
+      standInMedication: !<reference.SceneObject> 6f993bbc-7673-4478-a9d9-1d2913f87bd3
+      standInPersonalCare: !<reference.SceneObject> 5fd4d282-3625-40c5-93dc-d836f79d0f99
+      standInClothing: !<reference.SceneObject> 66636e65-ccd0-40bf-92a6-bfeb6902d4eb
+      anchorMedication: !<reference.SceneObject> e24a46bd-5a82-45df-b2e8-a2812adf083f
+      anchorPersonalCare: !<reference.SceneObject> 62d0479f-704c-48eb-bba9-c2d8fdf01ef3
+      anchorClothing: !<reference.SceneObject> 4db714e3-f7f6-46f7-8c83-ec0f59d51c96
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/0f156d2d-58a8-4fe5-a949-791bbfade37f>
+  PrefabRemaps:
+    []
+  Name: Comb
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 9.000000, y: 72.000000, z: 18.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a24a7e15-dc96-492c-a15c-ecb24622b9b4
+  Components:
+    []
+- !<SceneObject/10fee8d4-21ad-420d-b741-da652e66d3a7>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3a138f68-4de5-4162-8646-0e7d8e3be5f7
+  Components:
+    []
+- !<SceneObject/118cb2e5-e721-41c3-9bf7-b3452adec164>
+  PrefabRemaps:
+    []
+  Name: InfoAnchor_Medication
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -10.000000, y: 105.000000, z: 17.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/15d82e0f-9235-42a4-9f6e-ff4ba83dfe5c>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0b5e123e-14a6-4c72-a946-fae4b3f5a791
+  Components:
+    []
+- !<RenderMeshVisual/165deab3-7016-4ecd-b2ff-466b9d127387>
+  PrefabRemaps:
+    []
+  Name: WaterGlass
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 77bb9eae-fbed-40f8-b667-acf808999674
+  Mesh: !<reference> 6fc5529a-c785-41f4-9891-35eec066a515
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/16e90e65-3b8e-4c11-afaa-f67317d54ed8>
+  PrefabRemaps:
+    []
+  Name: LeafIndex
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> bcd0169a-1c7d-49fa-9cdc-9a9317bdf91d
+    - !<own> 95c89c46-c690-4ab9-831d-e86a4baa0ad5
+- !<SceneObject/17150718-779c-443a-819e-082a764e9501>
+  PrefabRemaps:
+    []
+  Name: Cue_GetDressed
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 116.000000, z: 24.000000}
+    Rotation: {x: 90.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<RenderMeshVisual/1a6836ef-2487-4efa-8635-a17455b0596a>
+  PrefabRemaps:
+    []
+  Name: HangingShirt
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b70eacb0-e253-4915-8761-8b43068f07a1
+  Mesh: !<reference> 3a7afde6-7b91-41a9-bf97-c5c1a2a63aea
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/1a97457c-c208-4635-9ad1-ff9f15b5679c>
+  PrefabRemaps:
+    []
+  Name: Cue_Medication
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -19.000000, y: 70.099998, z: 5.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/1ad48e9e-454a-4c2d-84f9-12be35543618>
+  PrefabRemaps:
+    []
+  Name: BedsideTable
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0262a22a-8fcc-473f-99cf-3e59db3d24cc
+  Components:
+    []
+- !<RenderMeshVisual/1e087b0b-bb54-4cef-89ab-750d53703daf>
+  PrefabRemaps:
+    []
+  Name: HangingTrousers
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 53bb945f-973d-4333-b489-30666494f46d
+  Mesh: !<reference> 77c8c6d5-a690-4ee9-b34f-3f590f4ecb00
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/207a1211-a0ee-4282-86ea-5789ed4bd38a>
+  PrefabRemaps:
+    []
+  Name: LeftHandVisual
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8188d498-737c-417e-95dc-3842db9ac98c
+- !<SceneObject/22672c06-be7d-48fa-b439-7b37db356111>
+  PrefabRemaps:
+    []
+  Name: InfoAnchor_Glasses
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 30.000000, y: 103.000000, z: 20.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<ScriptComponent/22b7eac0-9c48-451d-9bb4-5873ae087783>
+  PrefabRemaps:
+    []
+  Name: MouseInteractor
+  Enabled: true
+  ScriptAsset: !<reference> fa8d58de-519f-43c1-a79d-1bfa5fdecfb0
+  ScriptInputsDefault:
+    indirectDragThreshold: true
+    _drawDebug: true
+    mouseTargetingMode: true
+    moveInDepth: true
+    moveInDepthAmount: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      indirectDragThreshold: !<float> 3.000000
+      _drawDebug: false
+      mouseTargetingMode: !<float> 2.000000
+      moveInDepth: false
+      moveInDepthAmount: !<float> 5.000000
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/2683f4ee-f916-4d13-9f64-ca5ff8a32e89>
+  PrefabRemaps:
+    []
+  Name: CheckmarkInfoCard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 45.000000, y: 105.000000, z: -38.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/268d29d7-2589-4198-af71-86992189455c>
+  PrefabRemaps:
+    []
+  Name: InfoAnchor_CombHair
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 12.000000, y: 103.000000, z: 20.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<ScriptComponent/26bb1e7f-793c-46be-b954-9b7293185718>
+  PrefabRemaps:
+    []
+  Name: KinoraMainCardUI
+  Enabled: true
+  ScriptAsset: !<reference> 15c5dd01-4d93-47d4-b904-64ebd003f230
+  ScriptInputsDefault:
+    cardWidthCm: true
+    cardHeightCm: true
+    buttonHeightCm: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      greetingCard: !<reference.SceneObject> adae8951-b08f-49a0-855a-7523272e1e0c
+      taskCard: !<reference.SceneObject> e3a34f5c-daa1-4859-a8a9-7f828d853f68
+      medicationCard: !<reference.SceneObject> 691525c5-91e2-4219-9c7e-5b5685a4a7f6
+      waitCard: !<reference.SceneObject> 0d61b187-5a6a-4403-94fd-c47e5b32de4a
+      helpCard: !<reference.SceneObject> d64a8aaa-83c2-4534-8d25-7527d091702e
+      finishCard: !<reference.SceneObject> f3d7c189-9507-4b36-b019-e006eafd178c
+      cardWidthCm: !<float> 20.000000
+      cardHeightCm: !<float> 14.000000
+      buttonHeightCm: !<float> 5.000000
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/2723b2fd-1a2d-492e-a475-0daef5079299>
+  PrefabRemaps:
+    []
+  Name: Spectacles
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 49b1955d-f115-4a44-b940-8a13718d926f
+  Mesh: !<reference> 7f5cca74-1779-4feb-8dc6-0efe0aec9b6c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/29aa6c97-c8b8-4ad8-ad04-dd162fdc632e>
+  PrefabRemaps:
+    []
+  Name: Hairbrush
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -15.000000, y: 72.000000, z: -5.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 518fec22-f519-42dc-9e7c-5f1ba1d72369
+  Components:
+    []
+- !<RenderMeshVisual/2b437a96-35a5-4ae5-976d-d553a178386e>
+  PrefabRemaps:
+    []
+  Name: Hairbrush
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 41176b8f-6c3d-424b-bd63-22097667837b
+  Mesh: !<reference> 31edf573-96a0-4054-ae25-ef21ec780868
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/2c4b4768-d6b0-4d3a-a85c-62cf61d1b155>
+  PrefabRemaps:
+    []
+  Name: InfoAnchor_GetDressed
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 33.000000, y: 124.000000, z: 25.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/2c79caa5-4e50-48c4-8615-a3147b7a220a>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> eab7cac0-5c6e-46c1-894f-034c56d07092
+  Components:
+    []
+- !<SceneObject/2cd203cd-4354-45c8-a315-4fbbb70fd9a3>
+  PrefabRemaps:
+    []
+  Name: HangingShirt
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9109d3f8-7f55-4054-9255-d898d7a59245
+    - !<own> c617ea31-ab00-4a22-a693-f70d316908ea
+    - !<own> 1a6836ef-2487-4efa-8635-a17455b0596a
+- !<ScriptComponent/2e87398d-d081-40b2-8a86-f0e88904da20>
+  PrefabRemaps:
+    []
+  Name: HandVisual
+  Enabled: true
+  ScriptAsset: !<reference> f9b29b39-ec8c-41bd-8b53-769ae9b818b8
+  ScriptInputsDefault:
+    _meshType: true
+    _fullHandMaterial: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      handType: right
+      _meshType: None
+      _fullHandMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/3072fe94-14ee-4956-b845-3241630aaf2d>
+  PrefabRemaps:
+    []
+  Name: KinoraStationUI
+  Enabled: true
+  ScriptAsset: !<reference> 9102ff5e-97d7-496d-bdcb-1b4d8c0f342b
+  ScriptInputsDefault:
+    infoCardWidthCm: true
+    infoCardHeightCm: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      statusLabelRoot: !<reference.SceneObject> 632c56b4-550e-4a84-b896-a8180923a35f
+      infoCardRoot: !<reference.SceneObject> 2683f4ee-f916-4d13-9f64-ca5ff8a32e89
+      infoCardWidthCm: !<float> 0.000000
+      infoCardHeightCm: !<float> 0.000000
+      confirmColor: !<Vec4> {x: 0.560784, y: 0.862745, z: 0.698039, w: 1.000000}
+      pendingColor: !<Vec4> {x: 0.933333, y: 0.752941, z: 0.486275, w: 1.000000}
+      autoHideSec: !<float> 5.000000
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/3337e2c2-c463-46f2-ad6a-a937a37ae5c4>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7b39c374-1222-4f7c-a518-3d86f882b039
+  Components:
+    []
+- !<SceneObject/33fd7069-08ad-4de9-9a77-a1da641d381d>
+  PrefabRemaps:
+    []
+  Name: RightHandInteractor
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> dcc276f6-b65c-4443-bd70-270ee9cfa49d
+- !<SceneObject/3603192b-269a-4b17-aac1-48d35e52b286>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 95cf04a0-9878-4c25-8ccd-ebb6446d07fd
+  Components:
+    []
+- !<SceneObject/37b80d1d-acd1-45f6-b0e4-1187aa9fbac3>
+  PrefabRemaps:
+    []
+  Name: Mirror
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 82.000000, z: -21.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9e888302-b229-40d5-9b48-3d49de04ea84
+  Components:
+    []
+- !<SceneObject/3a138f68-4de5-4162-8646-0e7d8e3be5f7>
+  PrefabRemaps:
+    []
+  Name: RoomFloor
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f5a1ad68-b76d-4c7a-8d5c-3e683a1f20b2
+    - !<own> a0cda6fe-f015-41c1-911f-884d30f0fc89
+- !<RenderMeshVisual/3ae64849-0096-4205-a6bf-48e0bc6b5fc0>
+  PrefabRemaps:
+    []
+  Name: ChecklistCard
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a71bbb24-8508-4b04-913f-2784dc97dabe
+  Mesh: !<reference> 1d41dee8-691a-4145-a1cf-76316c87152b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/3c408311-cb24-43f4-9ac6-9e1b26a1ebc1>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 50004e6b-f405-4361-aad3-1d676b1069ce
+  Components:
+    []
+- !<SceneObject/3ebfe244-84f1-4416-aea4-8570daddf15c>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d7ca8630-5557-495b-a837-09db4f63bcf4
+  Components:
+    []
+- !<SceneObject/3ecdabea-9b51-4658-b32f-b40becc169b0>
+  PrefabRemaps:
+    []
+  Name: StationAnchors
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e24a46bd-5a82-45df-b2e8-a2812adf083f
+    - !<own> 62d0479f-704c-48eb-bba9-c2d8fdf01ef3
+    - !<own> 4db714e3-f7f6-46f7-8c83-ec0f59d51c96
+  Components:
+    - !<own> 3072fe94-14ee-4956-b845-3241630aaf2d
+    - !<own> ef457b16-47b4-4e92-bc29-d9d50c7e5056
+- !<SceneObject/4007fda9-2e60-4118-92ef-3e09b080e83a>
+  PrefabRemaps:
+    - 10fee8d4-21ad-420d-b741-da652e66d3a7: 8b59e663-4a7a-4a74-6759-2aeb2b2008a9
+    - 4007fda9-2e60-4118-92ef-3e09b080e83a: 283c5cc7-eff2-4c48-7bdd-14a8161bfb09
+    - 567d950a-1a7a-4d14-9d5e-6d3bdbf6e6c1: eb33ac6f-111f-49e3-5d10-62b8a0022458
+    - 8b453230-d414-4ad0-9d37-8739048fb385: bc29da60-11b7-499b-5839-45db6003d05a
+    - a6cb82ab-2dd6-4082-884c-d89230829c77: f8a845d2-9b68-4e08-5d92-94cc82ebb46b
+  Name: RoomFloorMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 567d950a-1a7a-4d14-9d5e-6d3bdbf6e6c1
+  Components:
+    []
+- !<SceneObject/43f4e419-e278-415f-8cb7-6a2528d7c2c4>
+  PrefabRemaps:
+    - 0da92478-f5f2-48dc-88f9-c20a345e9ed8: 2571bde5-29ad-4c5a-420e-9d57eeaf299a
+    - 43f4e419-e278-415f-8cb7-6a2528d7c2c4: 65a456a2-83c4-45e7-5a6b-6dd7636f2e82
+    - 7a98fae8-1fad-4b71-afd0-c40e1b9dffcb: 79752ea9-d823-405d-6564-e1be672e69af
+    - 7c147019-426f-4689-bcf1-a21f7fd3683c: 35464c39-e70a-45af-508e-9bb45d948fca
+    - fd1badf6-3859-4cf0-874e-4a6117c3e158: faeb546b-fa13-4a96-7e29-6b139e921180
+  Name: HangingCardiganMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7a98fae8-1fad-4b71-afd0-c40e1b9dffcb
+  Components:
+    []
+- !<RenderMeshVisual/43fc66d2-0127-4bf8-88a6-b9674f9c808f>
+  PrefabRemaps:
+    []
+  Name: HangingCardigan
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 130f68ae-a15d-4748-8dcd-1a92c83ac8be
+  Mesh: !<reference> c276f44a-5f9e-4852-9bf7-634af07068b1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/446510b0-85cf-4ba6-8b49-d172b1febc7e>
+  PrefabRemaps:
+    []
+  Name: Wardrobe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2e3268e7-701c-4804-8d2b-89617829d0e2
+  Mesh: !<reference> 8fc834e8-a97f-4515-919a-1b2282e2269d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/48ae49a8-4394-48c9-99af-515cf318dc3d>
+  PrefabRemaps:
+    []
+  Name: DressingTable
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4b7960e3-f845-4983-8994-eb850f66720c
+  Mesh: !<reference> fe0be08a-f5d9-4e0c-a5b7-bb79292b4ad5
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/498d265b-337e-4b18-a4b1-3541c514962b>
+  PrefabRemaps:
+    []
+  Name: MedicationOrganizer
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a71bbb24-8508-4b04-913f-2784dc97dabe
+  Mesh: !<reference> 368cac34-91c9-48e8-84a9-4eabf5d8c9c9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ScriptComponent/49c270e3-6c93-43ca-8bb3-3a1cb37fe31f>
+  PrefabRemaps:
+    []
+  Name: CursorController
+  Enabled: true
+  ScriptAsset: !<reference> 33b8ff0f-4908-4414-8821-6b37f1775435
+  ScriptInputsDefault:
+    drawDebug: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      drawDebug: false
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/49e73334-7a01-4a0f-9831-e86ee4dd0090>
+  PrefabRemaps:
+    []
+  Name: Comb
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b1c72b2e-1013-40a2-a3b8-5663751fc1ab
+  Mesh: !<reference> 0b1f8298-b8e8-4d9d-8a54-ab76fc0e971b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/4a08ebf7-043a-4c6c-8fef-5697fe64a8e5>
+  PrefabRemaps:
+    []
+  Name: ThemeManager
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> bfc61e5d-1987-44ae-9fab-106f1ceb83ea
+- !<SceneObject/4a611e5c-bd7f-457d-934c-dc7b7c98a269>
+  PrefabRemaps:
+    []
+  Name: Comb
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 49e73334-7a01-4a0f-9831-e86ee4dd0090
+- !<SceneObject/4aa226d7-1532-49d0-ba3b-0b729419bb82>
+  PrefabRemaps:
+    []
+  Name: HangingTrousers
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 01a86264-fac8-49fa-a3cb-09c0d8ba54eb
+    - !<own> 1e087b0b-bb54-4cef-89ab-750d53703daf
+- !<SceneObject/4b288813-d6f5-4cc7-99ce-d6aeb632ee9b>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f147b682-685f-40ce-a30c-b0b4997a7fdb
+  Components:
+    []
+- !<RenderMeshVisual/4bd50c44-f03d-46dd-bf72-e7be3996ac14>
+  PrefabRemaps:
+    []
+  Name: Spectacles
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c0f67705-d1f7-4c13-91c6-735d3d5e5247
+  Mesh: !<reference> 2fb54fb8-9fe1-462b-bef3-3b4b5269df58
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/4db714e3-f7f6-46f7-8c83-ec0f59d51c96>
+  PrefabRemaps:
+    []
+  Name: Anchor_Clothing
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -35.000000, y: 0.000000, z: -80.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 17150718-779c-443a-819e-082a764e9501
+    - !<own> d5b53e8b-a60d-4e10-96f3-fdfac16125ab
+    - !<own> 2c4b4768-d6b0-4d3a-a85c-62cf61d1b155
+  Components:
+    []
+- !<SceneObject/50004e6b-f405-4361-aad3-1d676b1069ce>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cadb7949-d67f-4759-8cf8-cc85c5c6d065
+  Components:
+    []
+- !<SceneObject/5173ca04-84d3-4327-bd1c-a6e9b0160c95>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4aa226d7-1532-49d0-ba3b-0b729419bb82
+  Components:
+    []
+- !<SceneObject/518fec22-f519-42dc-9e7c-5f1ba1d72369>
+  PrefabRemaps:
+    - 3603192b-269a-4b17-aac1-48d35e52b286: 2e9915e4-413a-463c-61ed-89e45c11f822
+    - 518fec22-f519-42dc-9e7c-5f1ba1d72369: 696f3193-b0ca-4183-6153-c49d0f49d6d2
+    - 52530785-5f90-44eb-bb05-515fa1b56b87: 1e69de2b-75a0-428b-5b25-38d2d4b8b3d6
+    - 79af0cbd-c03e-4ffb-ad18-868110f99b87: 5cea8da7-9c4a-46fa-568e-b542e0ca6e45
+    - efce5851-09db-41f7-ae75-6c7b018c998f: e30a32f1-aee4-40f4-6096-9431e18c4830
+  Name: HairbrushMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 52530785-5f90-44eb-bb05-515fa1b56b87
+  Components:
+    []
+- !<SceneObject/52530785-5f90-44eb-bb05-515fa1b56b87>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3603192b-269a-4b17-aac1-48d35e52b286
+  Components:
+    []
+- !<SceneObject/567d950a-1a7a-4d14-9d5e-6d3bdbf6e6c1>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 10fee8d4-21ad-420d-b741-da652e66d3a7
+  Components:
+    []
+- !<DeviceTracking/569d4d6a-3537-43df-bf20-d9a5c35d73c3>
+  PrefabRemaps:
+    []
+  Name: Device Tracking
+  Enabled: true
+  DeviceTrackingMode: World
+  RotationOptions: !<RotationOptions>
+    InvertRotation: false
+  SurfaceOptions: !<SurfaceOptions>
+    EnhanceWithNativeAR: false
+- !<SceneObject/5a239578-17cd-4857-9926-6c9ab7ecbc67>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a40a2f8f-0095-46d9-88bc-39348055b01b
+  Components:
+    []
+- !<SceneObject/5aeae3f4-776d-4850-8c27-80a68b865c5b>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4b288813-d6f5-4cc7-99ce-d6aeb632ee9b
+  Components:
+    []
+- !<SceneObject/5fd4d282-3625-40c5-93dc-d836f79d0f99>
+  PrefabRemaps:
+    []
+  Name: StandIn_PersonalCareStation
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -70.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 90.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7ee7e6a4-fea3-41c6-8bad-241b1b1bc27d
+    - !<own> 37b80d1d-acd1-45f6-b0e4-1187aa9fbac3
+    - !<own> f08f5c71-6ffe-4f38-9347-12bd6376e097
+    - !<own> 0f156d2d-58a8-4fe5-a949-791bbfade37f
+    - !<own> 29aa6c97-c8b8-4ad8-ad04-dd162fdc632e
+  Components:
+    []
+- !<RenderMeshVisual/618a61d7-fc97-4a43-a741-3c088311c223>
+  PrefabRemaps:
+    []
+  Name: Mirror
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4ad8f490-c1d1-4998-aae2-9619f37c25ad
+  Mesh: !<reference> 5d656573-2514-4b2f-8dcb-07c9b1664989
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/62d0479f-704c-48eb-bba9-c2d8fdf01ef3>
+  PrefabRemaps:
+    []
+  Name: Anchor_PersonalCare
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -70.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 90.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d3acc7d6-858a-4486-baa2-a24e7ba9b352
+    - !<own> 8482e2f3-fa08-4da4-8dd3-e5f6751e34ff
+    - !<own> c8731121-e7d2-4b4e-a444-8e9abcb74b80
+    - !<own> ddf60870-d34e-4e43-8796-7b9ccd92fe20
+    - !<own> 268d29d7-2589-4198-af71-86992189455c
+    - !<own> 22672c06-be7d-48fa-b439-7b37db356111
+  Components:
+    []
+- !<SceneObject/632c56b4-550e-4a84-b896-a8180923a35f>
+  PrefabRemaps:
+    []
+  Name: StatusLabel_Medication
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -10.000000, y: 79.000000, z: 19.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/66636e65-ccd0-40bf-92a6-bfeb6902d4eb>
+  PrefabRemaps:
+    []
+  Name: StandIn_ClothingStation
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -35.000000, y: 0.000000, z: -80.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d5ad97b8-7d1f-4a68-b9c1-5559d5094018
+    - !<own> ca986bc1-695c-4b7d-8edb-be10133f02e9
+    - !<own> eafcf81c-3476-4212-8c6b-f74053091e3f
+    - !<own> 728095e9-768c-45a3-bd84-95016ea91747
+  Components:
+    []
+- !<SceneObject/66b8ff3c-0490-4d85-98b2-a62cdb2e0644>
+  PrefabRemaps:
+    []
+  Name: "[OPTIONAL] Visuals"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> dfee5287-6c23-4bf1-8c11-d31c5a9dbdef
+    - !<own> d07f0cad-6e5b-4b6b-8187-beb9f74fe873
+  Components:
+    []
+- !<SceneObject/691525c5-91e2-4219-9c7e-5b5685a4a7f6>
+  PrefabRemaps:
+    []
+  Name: MedicationCard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/698d2576-46e0-46d2-bce4-d318f1cf4be2>
+  PrefabRemaps:
+    []
+  Name: KINORA_SeatRig
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 120.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 00000000-0000-0065-0000-000000000064
+  Components:
+    - !<own> df90d354-071e-4ef7-a6a1-33dd76d56337
+- !<SceneObject/6b721e88-04b2-42f5-b1b6-3745eefd14c2>
+  PrefabRemaps:
+    - 1ccd6a73-83f9-4bd9-b5e6-1d1ce64faabc: d4724a09-e4b6-4ca3-47b0-fa9704fa6ddc
+    - 2c79caa5-4e50-48c4-8615-a3147b7a220a: bc926505-476d-42ed-6d63-012dd1065320
+    - 6b721e88-04b2-42f5-b1b6-3745eefd14c2: 1603d7a3-e721-4a24-79b8-f4c574d8ea72
+    - eab7cac0-5c6e-46c1-894f-034c56d07092: f4c4e746-604e-4d23-5289-aab68f2e9b48
+    - f002af38-48fa-48d6-b92e-0ea72f7d6a3f: 9ab673c6-ec92-4c5a-70f1-7c1b43171f0b
+  Name: HangingShirtMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2c79caa5-4e50-48c4-8615-a3147b7a220a
+  Components:
+    []
+- !<RenderMeshVisual/6e2ef6a4-0197-4598-9a72-95f402327d18>
+  PrefabRemaps:
+    []
+  Name: BedsideTable
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 685a2b7b-5b3c-4ce9-8ff4-e22f466ac994
+  Mesh: !<reference> 96a445da-e0f7-49d6-93b6-9041e63a25cd
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6f899f22-d33d-4b9d-9cbc-f901e3eb79c8>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5173ca04-84d3-4327-bd1c-a6e9b0160c95
+  Components:
+    []
+- !<SceneObject/6f993bbc-7673-4478-a9d9-1d2913f87bd3>
+  PrefabRemaps:
+    []
+  Name: StandIn_MedicationStation
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 55.000000, y: 0.000000, z: -55.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1ad48e9e-454a-4c2d-84f9-12be35543618
+    - !<own> b1189022-bdc5-4459-9d73-e9c86121f5d6
+    - !<own> 8f4b1724-84be-486b-8293-539f2e5e0982
+    - !<own> ba9d1895-6b3a-47a0-a278-1d158f764465
+  Components:
+    []
+- !<SceneObject/728095e9-768c-45a3-bd84-95016ea91747>
+  PrefabRemaps:
+    []
+  Name: HangingTrousers
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 20.000000, y: 58.000000, z: 11.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> de3c1130-3394-4568-a069-ebc00caf4aa0
+  Components:
+    []
+- !<SceneObject/753a381c-d7db-42fe-8be3-5fdb57ad3424>
+  PrefabRemaps:
+    []
+  Name: MouseInteractor
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 22b7eac0-9c48-451d-9bb4-5873ae087783
+- !<SceneObject/7a98fae8-1fad-4b71-afd0-c40e1b9dffcb>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fd1badf6-3859-4cf0-874e-4a6117c3e158
+  Components:
+    []
+- !<SceneObject/7b39c374-1222-4f7c-a518-3d86f882b039>
+  PrefabRemaps:
+    []
+  Name: DressingTable
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 48ae49a8-4394-48c9-99af-515cf318dc3d
+    - !<own> abcce9af-8ed0-4bfe-be30-2e299046b202
+- !<SceneObject/7c29dd70-9fa0-4e04-8877-aaecbed78075>
+  PrefabRemaps:
+    - 211ea679-f68e-45e4-9f86-00852cc9a4fd: 7bba0fba-e338-4dd9-4245-91c27c9850fa
+    - 3ebfe244-84f1-4416-aea4-8570daddf15c: d26a6ab6-6131-40dd-5b8b-987d8032a8e9
+    - 7c29dd70-9fa0-4e04-8877-aaecbed78075: b9f8fc39-0519-4e74-7b8f-1135308fd23a
+    - d7ca8630-5557-495b-a837-09db4f63bcf4: f8f5a733-a32f-4553-56a2-04de9aec91d5
+    - e0965c94-1bd9-4bb7-b409-b755831ca425: f826d3b6-7bcd-4171-7f80-649a291ba986
+  Name: WaterGlassMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3ebfe244-84f1-4416-aea4-8570daddf15c
+  Components:
+    []
+- !<SceneObject/7ec99320-c318-45bf-b0b9-68804a7052e3>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> be57d0fc-c010-4b46-8f9d-6bddbd5c940f
+  Components:
+    []
+- !<SceneObject/7ee7e6a4-fea3-41c6-8bad-241b1b1bc27d>
+  PrefabRemaps:
+    []
+  Name: DressingTable
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d975bdb4-0e60-4262-9256-e8695a49aee1
+  Components:
+    []
+- !<ScriptComponent/8188d498-737c-417e-95dc-3842db9ac98c>
+  PrefabRemaps:
+    []
+  Name: HandVisual
+  Enabled: true
+  ScriptAsset: !<reference> f9b29b39-ec8c-41bd-8b53-769ae9b818b8
+  ScriptInputsDefault:
+    _meshType: true
+    _fullHandMaterial: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      handType: left
+      _meshType: None
+      _fullHandMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/84460282-fd8a-47a1-bfad-34ecde4a6113>
+  PrefabRemaps:
+    []
+  Name: Wardrobe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c7ce04bf-a469-4f29-966b-0f13c454ca78
+  Mesh: !<reference> d81f76be-fb01-4942-a2a9-9cbd1bb64946
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8482e2f3-fa08-4da4-8dd3-e5f6751e34ff>
+  PrefabRemaps:
+    []
+  Name: Cue_Glasses
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 30.000000, y: 72.099998, z: 1.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/86657d6c-4704-4c42-8f29-ec416b52fccd>
+  PrefabRemaps:
+    []
+  Name: DirectionPrompt
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 124.000000, z: -50.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8875cfea-fd22-4a6f-a353-f7eece917b34
+- !<SceneObject/869da0f5-1084-457b-9868-e370bcc12fe1>
+  PrefabRemaps:
+    []
+  Name: DirectionCue
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e6ed0f9e-6dfb-4312-96fb-4469b370469e
+    - !<own> 86657d6c-4704-4c42-8f29-ec416b52fccd
+  Components:
+    - !<own> d20854cb-0cc6-4a6e-8e9c-b9ab2107c014
+- !<ScriptComponent/8875cfea-fd22-4a6f-a353-f7eece917b34>
+  PrefabRemaps:
+    []
+  Name: KinoraDirectionUI
+  Enabled: true
+  ScriptAsset: !<reference> 9815ecc8-d5cd-4c10-b754-20eeadb5419a
+  ScriptInputsDefault:
+    promptWidthCm: true
+    promptHeightCm: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      promptWidthCm: !<float> 0.000000
+      promptHeightCm: !<float> 0.000000
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/8f4b1724-84be-486b-8293-539f2e5e0982>
+  PrefabRemaps:
+    []
+  Name: WaterGlass
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 15.000000, y: 70.000000, z: 13.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7c29dd70-9fa0-4e04-8877-aaecbed78075
+  Components:
+    []
+- !<RenderMeshVisual/9109d3f8-7f55-4054-9255-d898d7a59245>
+  PrefabRemaps:
+    []
+  Name: HangingShirt
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8d939152-7c3c-4cf3-a0e9-eade3e2b7bed
+  Mesh: !<reference> f4bef443-ff1d-4bf2-ba46-7b7ac4fcb0ff
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9305a581-568f-4c61-8e01-d4579b2ef925>
+  PrefabRemaps:
+    []
+  Name: HangingCardigan
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 43fc66d2-0127-4bf8-88a6-b9674f9c808f
+    - !<own> d848658f-1d1a-4b75-adfb-bb9733ba64ac
+    - !<own> a9e39cac-465a-44e4-b425-a94adaa401d8
+- !<RenderMeshVisual/944d16d8-d5e4-4506-a059-8d254b417e5b>
+  PrefabRemaps:
+    []
+  Name: BedsideTable
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e48aff3c-5d6a-417c-ad46-383ef18566e3
+  Mesh: !<reference> 8befd9dc-c3b2-4fbd-abd2-c5e551e151d3
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ScriptComponent/95c89c46-c690-4ab9-831d-e86a4baa0ad5>
+  PrefabRemaps:
+    []
+  Name: KinoraLeafRunner
+  Enabled: true
+  ScriptAsset: !<reference> 9e4d93dd-5712-479d-ae4a-a924b0af2af0
+  ScriptInputsDefault:
+    scenarioId: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      scenarioId: ""
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/95cf04a0-9878-4c25-8ccd-ebb6446d07fd>
+  PrefabRemaps:
+    []
+  Name: Hairbrush
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 2b437a96-35a5-4ae5-976d-d553a178386e
+    - !<own> c35537be-3f93-4805-aeb4-0f91c3d6b90e
+- !<ScriptComponent/9923d83d-4da4-4b02-9877-bc15df4fa016>
+  PrefabRemaps:
+    []
+  Name: KinoraMain
+  Enabled: true
+  ScriptAsset: !<reference> f3cc4ca4-138c-4f2f-b166-9446685a1a37
+  ScriptInputsDefault:
+    debugColliders: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      debugColliders: false
+      mainCard: !<MappingBased.AssignableType_1> 26bb1e7f-793c-46be-b954-9b7293185718
+      stationUI: !<MappingBased.AssignableType_2> 3072fe94-14ee-4956-b845-3241630aaf2d
+      directionUI: !<MappingBased.AssignableType_3> 8875cfea-fd22-4a6f-a353-f7eece917b34
+      markers: !<MappingBased.AssignableType_4> ef457b16-47b4-4e92-bc29-d9d50c7e5056
+      directionCue: !<MappingBased.AssignableType_5> d20854cb-0cc6-4a6e-8e9c-b9ab2107c014
+      cardFollower: !<MappingBased.AssignableType_6> bdef2b65-0bdc-4177-8f84-c5882198eccb
+      audio: !<MappingBased.AssignableType_7> be239403-1f53-4fdd-9367-621d594b4a9b
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/9926ca5c-862e-4855-82b9-72e955f162c4>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d22090f3-f8ef-4a37-a9e1-e0a1d605352a
+  Components:
+    []
+- !<SceneObject/9d0128e0-d73c-4fb6-9914-5223852a87d1>
+  PrefabRemaps:
+    []
+  Name: WaterGlass
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b192453f-176f-4bb1-8c56-54cbd65f803e
+    - !<own> 165deab3-7016-4ecd-b2ff-466b9d127387
+- !<SceneObject/9e888302-b229-40d5-9b48-3d49de04ea84>
+  PrefabRemaps:
+    - 0b5e123e-14a6-4c72-a946-fae4b3f5a791: 7ce6eda9-b06a-4d4e-6aea-c442632b29fb
+    - 15d82e0f-9235-42a4-9f6e-ff4ba83dfe5c: 1bb5527a-1eff-4d2e-4511-281a447b6a06
+    - 7fa97652-cb5a-4ecd-b6c3-b67454082b61: 863b2b15-38ea-4353-6689-19fc2d68c7f0
+    - 9e888302-b229-40d5-9b48-3d49de04ea84: 9b1d3de7-1a27-4360-6f08-d5db23c14ec4
+    - 9f4260fc-94fb-45f3-a808-60d59bc1e6db: 34a55ec2-2410-415b-4270-46b8377fc58b
+  Name: MirrorMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 15d82e0f-9235-42a4-9f6e-ff4ba83dfe5c
+  Components:
+    []
+- !<RenderMeshVisual/a0cda6fe-f015-41c1-911f-884d30f0fc89>
+  PrefabRemaps:
+    []
+  Name: RoomFloor
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b55443f0-12dd-4525-808f-3fe4fdc86fad
+  Mesh: !<reference> 02d9c3b2-61a8-4c5d-a804-a3e1d31222d5
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a24a7e15-dc96-492c-a15c-ecb24622b9b4>
+  PrefabRemaps:
+    - 500e6cfb-070a-45d1-ab4c-4135248591c5: 13659fa3-1681-4556-76ac-4f11043701ba
+    - 9926ca5c-862e-4855-82b9-72e955f162c4: c2ed4f78-1409-4232-7b45-fc22e236832b
+    - a24a7e15-dc96-492c-a15c-ecb24622b9b4: b809fc31-04ec-4226-4c69-fe9be5a5bdd8
+    - d22090f3-f8ef-4a37-a9e1-e0a1d605352a: 2b5d7cc6-34bb-4a05-751a-71bd7ed2b3be
+    - fabaa4e5-e5f6-4661-9291-a9483899239d: c38c8db1-580e-4c84-6c30-23a89bc9ebfd
+  Name: CombMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9926ca5c-862e-4855-82b9-72e955f162c4
+  Components:
+    []
+- !<SceneObject/a40a2f8f-0095-46d9-88bc-39348055b01b>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 03812900-d978-4faf-b343-a52acf628ddb
+  Components:
+    []
+- !<SceneObject/a83a5fe9-e996-4bdb-af48-b0be70decc15>
+  PrefabRemaps:
+    []
+  Name: LeftHandInteractor
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f4bc4d5b-2938-4e23-bdaf-6c72e310f1d4
+- !<RenderMeshVisual/a9e39cac-465a-44e4-b425-a94adaa401d8>
+  PrefabRemaps:
+    []
+  Name: HangingCardigan
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c559aa60-22f0-4c61-a99e-34f451e5c620
+  Mesh: !<reference> 81e01a28-1c96-4c97-9217-034fc2e316eb
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/abcce9af-8ed0-4bfe-be30-2e299046b202>
+  PrefabRemaps:
+    []
+  Name: DressingTable
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fcdc58ec-e20a-4fc6-a9c9-d901c38110e1
+  Mesh: !<reference> c764474f-bd1b-47e4-a718-3fb00902961e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/adae8951-b08f-49a0-855a-7523272e1e0c>
+  PrefabRemaps:
+    []
+  Name: GreetingCard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/b086566a-bdf0-40a8-90a6-c247e400da51>
+  PrefabRemaps:
+    - 177a7ee9-8bd5-4bf9-8d3c-d813f39f06cf: 0b96bf3d-682c-42f4-70ab-94c31f1195fe
+    - 5a239578-17cd-4857-9926-6c9ab7ecbc67: 6764d696-49e7-4863-5087-18abffc4c3c6
+    - 8ec1735b-389d-410c-97ed-bcd64a368b00: cb7fc787-f2c7-43aa-5c0e-5eddbade60e8
+    - a40a2f8f-0095-46d9-88bc-39348055b01b: 45bb2e6d-f7dd-406d-4260-2f86a99a9e08
+    - b086566a-bdf0-40a8-90a6-c247e400da51: 0f1cf916-9ec3-4779-60db-b379e7f51ea8
+  Name: WardrobeMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5a239578-17cd-4857-9926-6c9ab7ecbc67
+  Components:
+    []
+- !<SceneObject/b1189022-bdc5-4459-9d73-e9c86121f5d6>
+  PrefabRemaps:
+    []
+  Name: MedicationOrganizer
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.000000, y: 70.000000, z: 7.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e26be96e-987a-4d5c-8908-fa9b971d4af9
+  Components:
+    []
+- !<ScriptComponent/b1812ffd-fa0c-4eb6-8e32-ba228293b5ad>
+  PrefabRemaps:
+    []
+  Name: IKLogLevelConfiguration
+  Enabled: true
+  ScriptAsset: !<reference> ff7d0aa1-32aa-4b47-84b7-340260da1ef0
+  ScriptInputsDefault:
+    _debugModeEnabled: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      logLevelFilter: 3
+      _debugModeEnabled: false
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/b192453f-176f-4bb1-8c56-54cbd65f803e>
+  PrefabRemaps:
+    []
+  Name: WaterGlass
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> eed4afd9-e0ff-4f39-9223-d3b6d396ec0b
+  Mesh: !<reference> 372a516c-02ff-48de-844f-360eec527c56
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/ba9d1895-6b3a-47a0-a278-1d158f764465>
+  PrefabRemaps:
+    []
+  Name: ChecklistCard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 15.000000, y: 70.000000, z: -7.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f700194c-abc6-4d83-8047-b8e84a303726
+  Components:
+    []
+- !<ScriptComponent/bcd0169a-1c7d-49fa-9cdc-9a9317bdf91d>
+  PrefabRemaps:
+    []
+  Name: LeafIndex
+  Enabled: true
+  ScriptAsset: !<reference> 256e5e46-37fb-4c3c-a660-1b6f6dd1951c
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/bdef2b65-0bdc-4177-8f84-c5882198eccb>
+  PrefabRemaps:
+    []
+  Name: KinoraCardFollower
+  Enabled: true
+  ScriptAsset: !<reference> 8fa9ef65-7572-4e90-ab40-aec8be0cdfd8
+  ScriptInputsDefault:
+    belowEyeCm: true
+    recenterAngleDeg: true
+    glideSec: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      cameraObject: !<reference.SceneObject> 00000000-0000-0065-0000-000000000064
+      distanceCm: !<float> 50.000000
+      belowEyeCm: !<float> 18.000000
+      recenterAngleDeg: !<float> 25.000000
+      glideSec: 0.500000
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/be12ba65-60fe-438b-88f2-c22adab20a29>
+  PrefabRemaps:
+    []
+  Name: MessagingBridge
+  Enabled: true
+  ScriptAsset: !<reference> 9aa407db-2872-4afc-a162-cf7faf2a0f29
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/be239403-1f53-4fdd-9367-621d594b4a9b>
+  PrefabRemaps:
+    []
+  Name: KinoraAudio
+  Enabled: true
+  ScriptAsset: !<reference> c374104a-d2a5-4a31-9641-97cdf432ddd8
+  ScriptInputsDefault:
+    sfxVolume: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      sfxVolume: 0.500000
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/be57d0fc-c010-4b46-8f9d-6bddbd5c940f>
+  PrefabRemaps:
+    []
+  Name: BedsideTable
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 944d16d8-d5e4-4506-a059-8d254b417e5b
+    - !<own> 6e2ef6a4-0197-4598-9a72-95f402327d18
+- !<ScriptComponent/bfc61e5d-1987-44ae-9fab-106f1ceb83ea>
+  PrefabRemaps:
+    []
+  Name: ThemeManager
+  Enabled: true
+  ScriptAsset: !<reference> 7ae27bcb-2c1d-4c7a-b5e1-93a8109bd6a2
+  ScriptInputsDefault:
+    _theme: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      _theme: System3
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/c35537be-3f93-4805-aeb4-0f91c3d6b90e>
+  PrefabRemaps:
+    []
+  Name: Hairbrush
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 118e2bca-6528-4acd-b725-fae0be44b1f4
+  Mesh: !<reference> 04135562-d7c7-44f9-bdc4-f4653c0a2086
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c35b95aa-ade7-4a78-a170-554b25fd9807>
+  PrefabRemaps:
+    []
+  Name: Mirror
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 618a61d7-fc97-4a43-a741-3c088311c223
+    - !<own> 0d3b05de-86f0-4e47-957c-cc75adf3dd98
+- !<RenderMeshVisual/c5de8d4c-f3b4-42bb-abae-5ab23d006bd9>
+  PrefabRemaps:
+    []
+  Name: MedicationOrganizer
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 296dcfd7-cd0a-49db-a580-da08099f2b34
+  Mesh: !<reference> 34ce0603-4640-40d8-925b-cde3a8f5e202
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c5e9b638-200b-4131-86a9-119987c3b16e>
+  PrefabRemaps:
+    []
+  Name: "[REQUIRED] Core"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f956715d-e6a1-405c-856b-2577c634e7a9
+    - !<own> a83a5fe9-e996-4bdb-af48-b0be70decc15
+    - !<own> 33fd7069-08ad-4de9-9a77-a1da641d381d
+    - !<own> 753a381c-d7db-42fe-8be3-5fdb57ad3424
+  Components:
+    []
+- !<RenderMeshVisual/c617ea31-ab00-4a22-a693-f70d316908ea>
+  PrefabRemaps:
+    []
+  Name: HangingShirt
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 5562230f-172c-4b54-8b17-fda9940d1868
+  Mesh: !<reference> dafc4737-86a5-4356-abc7-98abf7a7b632
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c8731121-e7d2-4b4e-a444-8e9abcb74b80>
+  PrefabRemaps:
+    []
+  Name: Checkmark_CombHair
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 12.000000, y: 87.000000, z: 20.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/ca986bc1-695c-4b7d-8edb-be10133f02e9>
+  PrefabRemaps:
+    []
+  Name: HangingShirt
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -18.000000, y: 48.000000, z: 19.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6b721e88-04b2-42f5-b1b6-3745eefd14c2
+  Components:
+    []
+- !<ScriptComponent/cac2e85c-3b64-4654-8260-4736ad2a2e39>
+  PrefabRemaps:
+    []
+  Name: ConfigurationValidator
+  Enabled: true
+  ScriptAsset: !<reference> 5249534b-e5e3-494c-afad-124a32012655
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/cadb7949-d67f-4759-8cf8-cc85c5c6d065>
+  PrefabRemaps:
+    []
+  Name: ChecklistCard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3ae64849-0096-4205-a6bf-48e0bc6b5fc0
+    - !<own> ffbee06e-331e-470a-8a21-d50762059276
+- !<SceneObject/cb84f1ac-03f3-4223-85f6-2c3d9d19b7c7>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7ec99320-c318-45bf-b0b9-68804a7052e3
+  Components:
+    []
+- !<SceneObject/cc2a6c06-c10e-42c6-a9d8-ae0e5bb62a00>
+  PrefabRemaps:
+    - 207a1211-a0ee-4282-86ea-5789ed4bd38a: f24eade7-4784-4f7b-7076-ef3281b8ed81
+    - 22b7eac0-9c48-451d-9bb4-5873ae087783: 8e635d88-9a0d-4a5d-60c9-6384382137db
+    - 2e87398d-d081-40b2-8a86-f0e88904da20: d4da8107-4c33-4f45-469e-e20df6a6ac7e
+    - 33fd7069-08ad-4de9-9a77-a1da641d381d: 99e6c117-7864-41d8-4c62-17acfe71bc53
+    - 49c270e3-6c93-43ca-8bb3-3a1cb37fe31f: f05448db-5a08-4d04-64aa-13723f8d7ce2
+    - 66b8ff3c-0490-4d85-98b2-a62cdb2e0644: e7c7be4e-0d9b-4cd3-4515-578e27dfee29
+    - 753a381c-d7db-42fe-8be3-5fdb57ad3424: b7be8856-93cb-4049-76c3-e4a435b4d049
+    - 8188d498-737c-417e-95dc-3842db9ac98c: a7ac0bc1-703e-43f5-70cb-91e33cf39e04
+    - a83a5fe9-e996-4bdb-af48-b0be70decc15: 815b6ca2-77e6-4e1c-7002-5c6207b7cfbd
+    - b1812ffd-fa0c-4eb6-8e32-ba228293b5ad: 0b47d35b-d9ff-43aa-73e7-94efb366ba58
+    - c5e9b638-200b-4131-86a9-119987c3b16e: 70290c16-3e1e-4ebd-77be-11f99a7f536a
+    - cac2e85c-3b64-4654-8260-4736ad2a2e39: 1a77b076-e485-4ba9-7687-c0f54d4d2802
+    - cc2a6c06-c10e-42c6-a9d8-ae0e5bb62a00: ac190d7f-8f8a-427c-4cd7-034d38e5ab1c
+    - d07f0cad-6e5b-4b6b-8187-beb9f74fe873: 3bc29fda-0d40-4a4c-5e2e-10f770dc4149
+    - dcc276f6-b65c-4443-bd70-270ee9cfa49d: 6167dd36-c853-49b0-4d51-842079d5473c
+    - dfee5287-6c23-4bf1-8c11-d31c5a9dbdef: b1f777fc-9def-4cf7-6afb-038a1427adc4
+    - f4bc4d5b-2938-4e23-bdaf-6c72e310f1d4: 93a82b13-f1ae-404a-490c-0905b3c2bab5
+    - f86a4d71-ee48-4d76-bd8c-5ad299af018b: 2fb017cb-455d-49d8-7eed-a5fa2584cc71
+    - f956715d-e6a1-405c-856b-2577c634e7a9: 31059286-43ff-450e-7b8c-b4195ca1dd8e
+  Name: InteractionKit
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c5e9b638-200b-4131-86a9-119987c3b16e
+    - !<own> 66b8ff3c-0490-4d85-98b2-a62cdb2e0644
+  Components:
+    []
+- !<SceneObject/cdde253e-978b-468c-99e0-382bc1cbe3af>
+  PrefabRemaps:
+    []
+  Name: Checkmark_Medication
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -10.000000, y: 85.000000, z: 17.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/cdfd493c-bba0-412c-9cc2-3ca48000e063>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d5d51daa-c289-4ea2-9859-22f52ba7faae
+  Components:
+    []
+- !<SceneObject/d07f0cad-6e5b-4b6b-8187-beb9f74fe873>
+  PrefabRemaps:
+    []
+  Name: InteractorCursors
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 49c270e3-6c93-43ca-8bb3-3a1cb37fe31f
+- !<ScriptComponent/d20854cb-0cc6-4a6e-8e9c-b9ab2107c014>
+  PrefabRemaps:
+    []
+  Name: KinoraDirectionCue
+  Enabled: true
+  ScriptAsset: !<reference> 09cfb6dd-04d6-4868-9ef6-a5fd434d9759
+  ScriptInputsDefault:
+    promptYOffsetCm: true
+    viewHalfAngleHDeg: true
+    hysteresisDeg: true
+    viewHalfAngleVDeg: true
+    breathePeriodSec: true
+    fadeSec: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      cameraObject: !<reference.SceneObject> 00000000-0000-0065-0000-000000000064
+      arrowObject: !<reference.SceneObject> e6ed0f9e-6dfb-4312-96fb-4469b370469e
+      promptObject: !<reference.SceneObject> 86657d6c-4704-4c42-8f29-ec416b52fccd
+      directionUI: !<MappingBased.AssignableType_1> 8875cfea-fd22-4a6f-a353-f7eece917b34
+      edgeOffsetXCm: !<float> 13.000000
+      arrowYOffsetCm: !<float> 4.000000
+      promptYOffsetCm: !<float> 4.000000
+      distanceCm: !<float> 50.000000
+      viewHalfAngleHDeg: !<float> 15.000000
+      hysteresisDeg: !<float> 3.000000
+      viewHalfAngleVDeg: !<float> 17.000000
+      breathePeriodSec: !<float> 3.000000
+      fadeSec: 0.600000
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/d22090f3-f8ef-4a37-a9e1-e0a1d605352a>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4a611e5c-bd7f-457d-934c-dc7b7c98a269
+  Components:
+    []
+- !<SceneObject/d2bd2cad-aa50-459f-8aba-f72d4623909f>
+  PrefabRemaps:
+    []
+  Name: LEAF Plugin Bridge
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> be12ba65-60fe-438b-88f2-c22adab20a29
+- !<SceneObject/d3acc7d6-858a-4486-baa2-a24e7ba9b352>
+  PrefabRemaps:
+    []
+  Name: Cue_CombHair
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 9.000000, y: 72.099998, z: 8.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/d5ad97b8-7d1f-4a68-b9c1-5559d5094018>
+  PrefabRemaps:
+    []
+  Name: Wardrobe
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b086566a-bdf0-40a8-90a6-c247e400da51
+  Components:
+    []
+- !<SceneObject/d5b53e8b-a60d-4e10-96f3-fdfac16125ab>
+  PrefabRemaps:
+    []
+  Name: Checkmark_GetDressed
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 15.000000, y: 120.000000, z: 25.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/d5d51daa-c289-4ea2-9859-22f52ba7faae>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f9d2a8a1-e80e-46cc-8154-b3e4a227a10b
+  Components:
+    []
+- !<SceneObject/d64a8aaa-83c2-4534-8d25-7527d091702e>
+  PrefabRemaps:
+    []
+  Name: HelpCard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/d7ca8630-5557-495b-a837-09db4f63bcf4>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9d0128e0-d73c-4fb6-9914-5223852a87d1
+  Components:
+    []
+- !<RenderMeshVisual/d848658f-1d1a-4b75-adfb-bb9733ba64ac>
+  PrefabRemaps:
+    []
+  Name: HangingCardigan
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e54d4de4-77c0-4539-ab46-8c9b04b17edc
+  Mesh: !<reference> a43b822f-f278-4387-a304-a812f5b21a36
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d975bdb4-0e60-4262-9256-e8695a49aee1>
+  PrefabRemaps:
+    - 11610c37-8e2f-4cae-bedf-6d6fd1373387: 097f0039-f47d-4af2-64a7-fcc6a7a7609d
+    - 3337e2c2-c463-46f2-ad6a-a937a37ae5c4: dd44678b-4112-45c2-5042-6267356df3a3
+    - d975bdb4-0e60-4262-9256-e8695a49aee1: 3f68e580-8882-4eb6-7248-1854111170a8
+    - da2b11d1-d5b4-44f5-897a-9846b4e2c65c: b45c6655-e1aa-4bad-44b6-d33e918732f7
+    - f51e5cc8-1908-457b-9b99-8ac80e413508: 5a90067b-f6a5-4717-48b4-7e98ebf7bc58
+  Name: DressingTableMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f51e5cc8-1908-457b-9b99-8ac80e413508
+  Components:
+    []
+- !<SceneObject/dc383f60-012a-4fbf-928b-54321c517036>
+  PrefabRemaps:
+    []
+  Name: KINORA
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e2b158c4-a68a-464e-8b76-edf60390badd
+    - !<own> 3ecdabea-9b51-4658-b32f-b40becc169b0
+    - !<own> 869da0f5-1084-457b-9868-e370bcc12fe1
+    - !<own> 2683f4ee-f916-4d13-9f64-ca5ff8a32e89
+  Components:
+    - !<own> 0e56e8b9-9fe1-4d79-add4-efdf751262ce
+    - !<own> be239403-1f53-4fdd-9367-621d594b4a9b
+    - !<own> 9923d83d-4da4-4b02-9877-bc15df4fa016
+- !<ScriptComponent/dcc276f6-b65c-4443-bd70-270ee9cfa49d>
+  PrefabRemaps:
+    []
+  Name: HandInteractor
+  Enabled: true
+  ScriptAsset: !<reference> 4d0b0ec7-e669-4c4e-b2f7-32b9c59f24cc
+  ScriptInputsDefault:
+    indirectDragThreshold: true
+    _drawDebug: true
+    handType: true
+    directColliderEnterRadius: true
+    directColliderExitRadius: true
+    directDragThreshold: true
+    forcePokeOnNonDominantPalmProximity: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      indirectDragThreshold: !<float> 10.000000
+      _drawDebug: false
+      handType: right
+      directColliderEnterRadius: !<float> 1.000000
+      directColliderExitRadius: 1.500000
+      directDragThreshold: !<float> 3.000000
+      forcePokeOnNonDominantPalmProximity: false
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/ddf60870-d34e-4e43-8796-7b9ccd92fe20>
+  PrefabRemaps:
+    []
+  Name: Checkmark_Glasses
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 30.000000, y: 87.000000, z: 20.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/de3c1130-3394-4568-a069-ebc00caf4aa0>
+  PrefabRemaps:
+    - 03e25946-a553-473b-a0c6-fd36539f540e: f31105a2-1837-42ef-59fe-f8a30bdf0d21
+    - 1efe61b8-a95d-4adc-9da9-8fbc33d31251: df2ccee7-76a0-449e-7037-9ed63a88a388
+    - 5173ca04-84d3-4327-bd1c-a6e9b0160c95: 4a7e68c6-c869-4129-5897-9bc0ab8a69f1
+    - 6f899f22-d33d-4b9d-9cbc-f901e3eb79c8: 738a9f24-9a2f-4547-6ff9-a3af11e81c4b
+    - de3c1130-3394-4568-a069-ebc00caf4aa0: 2462ca37-d54f-41cb-7f52-a9962f3a9406
+  Name: HangingTrousersMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6f899f22-d33d-4b9d-9cbc-f901e3eb79c8
+  Components:
+    []
+- !<SceneObject/dec81342-1841-4ee7-b91b-a2d73fcd156e>
+  PrefabRemaps:
+    []
+  Name: RoomFloor
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -1.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4007fda9-2e60-4118-92ef-3e09b080e83a
+  Components:
+    []
+- !<ScriptComponent/df90d354-071e-4ef7-a6a1-33dd76d56337>
+  PrefabRemaps:
+    []
+  Name: KinoraSeatRig
+  Enabled: true
+  ScriptAsset: !<reference> 4f6e1a48-b042-488f-91f3-0559390b0809
+  ScriptInputsDefault:
+    eyeHeightCm: true
+    recenterOnStart: true
+    recenterWindowSec: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      eyeHeightCm: !<float> 120.000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0065-0000-000000000064
+      recenterOnStart: true
+      recenterWindowSec: 0.500000
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/dfee5287-6c23-4bf1-8c11-d31c5a9dbdef>
+  PrefabRemaps:
+    []
+  Name: HandVisuals
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 207a1211-a0ee-4282-86ea-5789ed4bd38a
+    - !<own> f86a4d71-ee48-4d76-bd8c-5ad299af018b
+  Components:
+    []
+- !<SceneObject/e24a46bd-5a82-45df-b2e8-a2812adf083f>
+  PrefabRemaps:
+    []
+  Name: Anchor_Medication
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 55.000000, y: 0.000000, z: -55.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1a97457c-c208-4635-9ad1-ff9f15b5679c
+    - !<own> cdde253e-978b-468c-99e0-382bc1cbe3af
+    - !<own> 118cb2e5-e721-41c3-9bf7-b3452adec164
+    - !<own> 632c56b4-550e-4a84-b896-a8180923a35f
+  Components:
+    []
+- !<SceneObject/e26be96e-987a-4d5c-8908-fa9b971d4af9>
+  PrefabRemaps:
+    - 4b288813-d6f5-4cc7-99ce-d6aeb632ee9b: 0ac9663d-71ff-48d5-46d7-46e24c6ce600
+    - 5aeae3f4-776d-4850-8c27-80a68b865c5b: 7675061b-4c1f-419d-50eb-38d01a32e2f8
+    - a05a7bdc-87d0-4eee-ba49-da1d8113c9d7: 12fa13f3-2252-47f6-4800-3fc1696436db
+    - e26be96e-987a-4d5c-8908-fa9b971d4af9: 32a80f90-077a-4dbc-4217-96a632e9b21f
+    - e61472c4-51e8-4eec-9fb0-b9faf2c793ad: 4044a026-e0c0-43de-68e8-ca33410a2329
+  Name: MedicationOrganizerMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5aeae3f4-776d-4850-8c27-80a68b865c5b
+  Components:
+    []
+- !<SceneObject/e2b158c4-a68a-464e-8b76-edf60390badd>
+  PrefabRemaps:
+    []
+  Name: MainCardAnchor
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 102.000000, z: -50.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> adae8951-b08f-49a0-855a-7523272e1e0c
+    - !<own> e3a34f5c-daa1-4859-a8a9-7f828d853f68
+    - !<own> 691525c5-91e2-4219-9c7e-5b5685a4a7f6
+    - !<own> 0d61b187-5a6a-4403-94fd-c47e5b32de4a
+    - !<own> d64a8aaa-83c2-4534-8d25-7527d091702e
+    - !<own> f3d7c189-9507-4b36-b019-e006eafd178c
+  Components:
+    - !<own> 26bb1e7f-793c-46be-b954-9b7293185718
+    - !<own> bdef2b65-0bdc-4177-8f84-c5882198eccb
+- !<SceneObject/e3a34f5c-daa1-4859-a8a9-7f828d853f68>
+  PrefabRemaps:
+    []
+  Name: TaskCard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/e6ed0f9e-6dfb-4312-96fb-4469b370469e>
+  PrefabRemaps:
+    []
+  Name: DirectionArrow
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 11.000000, y: 117.000000, z: -50.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/eab7cac0-5c6e-46c1-894f-034c56d07092>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2cd203cd-4354-45c8-a315-4fbbb70fd9a3
+  Components:
+    []
+- !<SceneObject/eafcf81c-3476-4212-8c6b-f74053091e3f>
+  PrefabRemaps:
+    []
+  Name: HangingCardigan
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.000000, y: 46.000000, z: 15.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 43f4e419-e278-415f-8cb7-6a2528d7c2c4
+  Components:
+    []
+- !<ScriptComponent/ef457b16-47b4-4e92-bc29-d9d50c7e5056>
+  PrefabRemaps:
+    []
+  Name: KinoraStationMarkers
+  Enabled: true
+  ScriptAsset: !<reference> 232b94f5-8470-45ed-96fd-7633910c282c
+  ScriptInputsDefault:
+    checkmarkColliderCm: true
+    infoCardAutoHideSec: true
+    cueFadeSec: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      cameraObject: !<reference.SceneObject> 00000000-0000-0065-0000-000000000064
+      cueMedication: !<reference.SceneObject> 1a97457c-c208-4635-9ad1-ff9f15b5679c
+      cueCombHair: !<reference.SceneObject> d3acc7d6-858a-4486-baa2-a24e7ba9b352
+      cueGlasses: !<reference.SceneObject> 8482e2f3-fa08-4da4-8dd3-e5f6751e34ff
+      cueGetDressed: !<reference.SceneObject> 17150718-779c-443a-819e-082a764e9501
+      checkmarkMedication: !<reference.SceneObject> cdde253e-978b-468c-99e0-382bc1cbe3af
+      checkmarkCombHair: !<reference.SceneObject> c8731121-e7d2-4b4e-a444-8e9abcb74b80
+      checkmarkGlasses: !<reference.SceneObject> ddf60870-d34e-4e43-8796-7b9ccd92fe20
+      checkmarkGetDressed: !<reference.SceneObject> d5b53e8b-a60d-4e10-96f3-fdfac16125ab
+      infoAnchorMedication: !<reference.SceneObject> 118cb2e5-e721-41c3-9bf7-b3452adec164
+      infoAnchorCombHair: !<reference.SceneObject> 268d29d7-2589-4198-af71-86992189455c
+      infoAnchorGlasses: !<reference.SceneObject> 22672c06-be7d-48fa-b439-7b37db356111
+      infoAnchorGetDressed: !<reference.SceneObject> 2c4b4768-d6b0-4d3a-a85c-62cf61d1b155
+      checkmarkColliderCm: !<float> 12.000000
+      infoCardAutoHideSec: !<float> 5.000000
+      cueFadeSec: 0.600000
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/f08f5c71-6ffe-4f38-9347-12bd6376e097>
+  PrefabRemaps:
+    []
+  Name: Spectacles
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 30.000000, y: 72.000000, z: 12.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0ab70adb-d47c-4d8a-bb7f-edd297eaeeba
+  Components:
+    []
+- !<SceneObject/f147b682-685f-40ce-a30c-b0b4997a7fdb>
+  PrefabRemaps:
+    []
+  Name: MedicationOrganizer
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 498d265b-337e-4b18-a4b1-3541c514962b
+    - !<own> c5de8d4c-f3b4-42bb-abae-5ab23d006bd9
+- !<SceneObject/f3d7c189-9507-4b36-b019-e006eafd178c>
+  PrefabRemaps:
+    []
+  Name: FinishCard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<ScriptComponent/f4bc4d5b-2938-4e23-bdaf-6c72e310f1d4>
+  PrefabRemaps:
+    []
+  Name: HandInteractor
+  Enabled: true
+  ScriptAsset: !<reference> 4d0b0ec7-e669-4c4e-b2f7-32b9c59f24cc
+  ScriptInputsDefault:
+    indirectDragThreshold: true
+    _drawDebug: true
+    directColliderEnterRadius: true
+    directColliderExitRadius: true
+    directDragThreshold: true
+    forcePokeOnNonDominantPalmProximity: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      indirectDragThreshold: !<float> 10.000000
+      _drawDebug: false
+      handType: left
+      directColliderEnterRadius: !<float> 1.000000
+      directColliderExitRadius: 1.500000
+      directDragThreshold: !<float> 3.000000
+      forcePokeOnNonDominantPalmProximity: false
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/f51e5cc8-1908-457b-9b99-8ac80e413508>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3337e2c2-c463-46f2-ad6a-a937a37ae5c4
+  Components:
+    []
+- !<RenderMeshVisual/f5a1ad68-b76d-4c7a-8d5c-3e683a1f20b2>
+  PrefabRemaps:
+    []
+  Name: RoomFloor
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d16bbda2-cfff-4c47-8105-2176689d2282
+  Mesh: !<reference> 22de7a31-5ca8-4e8f-bdeb-00a358eb3909
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f660f9e0-854d-4b3f-9eb7-9a1df1215ceb>
+  PrefabRemaps:
+    []
+  Name: StandIn_Room
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> dec81342-1841-4ee7-b91b-a2d73fcd156e
+    - !<own> 6f993bbc-7673-4478-a9d9-1d2913f87bd3
+    - !<own> 5fd4d282-3625-40c5-93dc-d836f79d0f99
+    - !<own> 66636e65-ccd0-40bf-92a6-bfeb6902d4eb
+  Components:
+    []
+- !<SceneObject/f700194c-abc6-4d83-8047-b8e84a303726>
+  PrefabRemaps:
+    - 3c408311-cb24-43f4-9ac6-9e1b26a1ebc1: d7bab204-3eb6-41b2-6494-e2a9984536cd
+    - 48a7ea57-8213-4ac8-8913-ba395413ea47: 982fe7bc-ff5a-40b4-427c-89078d8ac477
+    - 50004e6b-f405-4361-aad3-1d676b1069ce: ab599b34-68be-45d0-5e7a-40737b2d05cf
+    - 5d8f41fd-f753-41ae-8c65-a6ed21076170: 89575fb1-81e3-4d8e-4118-c1163d12011c
+    - f700194c-abc6-4d83-8047-b8e84a303726: 10cc3a52-3ec8-4319-5304-e2a6b65a6a62
+  Name: ChecklistCardMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3c408311-cb24-43f4-9ac6-9e1b26a1ebc1
+  Components:
+    []
+- !<SceneObject/f86a4d71-ee48-4d76-bd8c-5ad299af018b>
+  PrefabRemaps:
+    []
+  Name: RightHandVisual
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 2e87398d-d081-40b2-8a86-f0e88904da20
+- !<SceneObject/f956715d-e6a1-405c-856b-2577c634e7a9>
+  PrefabRemaps:
+    []
+  Name: Configuration
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> cac2e85c-3b64-4654-8260-4736ad2a2e39
+    - !<own> b1812ffd-fa0c-4eb6-8e32-ba228293b5ad
+- !<SceneObject/f9d2a8a1-e80e-46cc-8154-b3e4a227a10b>
+  PrefabRemaps:
+    []
+  Name: Spectacles
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 2723b2fd-1a2d-492e-a475-0daef5079299
+    - !<own> 4bd50c44-f03d-46dd-bf72-e7be3996ac14
+- !<SceneObject/fd1badf6-3859-4cf0-874e-4a6117c3e158>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9305a581-568f-4c61-8e01-d4579b2ef925
+  Components:
+    []
+- !<RenderMeshVisual/ffbee06e-331e-470a-8a21-d50762059276>
+  PrefabRemaps:
+    []
+  Name: ChecklistCard
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> df634d95-a402-4344-84d9-055de167c328
+  Mesh: !<reference> 230c82ee-cc0d-43c5-be4d-850378ac1632
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

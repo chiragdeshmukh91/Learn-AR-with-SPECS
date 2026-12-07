@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/5a888966-037e-4178-a130-1c167e477d55>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 4f6e1a48-b042-488f-91f3-0559390b0809
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 4f6e1a48-b042-488f-91f3-0559390b0809
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> f52461cc-1bbc-43de-94ff-77a8dfab1076
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/f52461cc-1bbc-43de-94ff-77a8dfab1076>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: eb19e7cb-75a2-4998-8b2b-bdbdabf6a4ba
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    eyeHeightCm: false
+    recenterOnStart: false
+    recenterWindowSec: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - eyeHeightCm: !<float> 120.000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      recenterOnStart: true
+      recenterWindowSec: 0.500000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float eyeHeightCm = 120 {"hint":"Seated eye height above the floor (cm)"}'
+    - '// @input SceneObject cameraObject {"hint":"Camera Object child; local position reset to 0"}'
+    - "// @input bool recenterOnStart = true {\"hint\":\"Lay the room out around the head's horizontal position when the Lens starts\"}"
+    - '// @input float recenterWindowSec = 0.5 {"hint":"How long after start the seated origin keeps settling (s)"}'

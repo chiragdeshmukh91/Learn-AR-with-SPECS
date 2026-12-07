@@ -1,0 +1,128 @@
+- !<AssetImportMetadata/9de0a6bf-9539-45b1-91ae-09208dd9b5cb>
+  ImportedAssetIds:
+    .hidden/CompletionCheckmark_green: !<reference> 5c886b9b-962e-469b-ab3f-166114a8b01b
+    26ba073d67b9d0dd: !<reference> c7abc91d-734a-4b97-8179-5fdca1108a1f
+    2abe3a9b989a7f36: !<reference> 2c3387cc-fad7-4be1-8106-200385a762e0
+    88ab437fd121cc69: !<reference> 396847d3-b0ae-4142-bb18-693e04833149
+    8c2c6f3cf8d060fd: !<reference> b8cc6a70-e896-4298-b33f-2c09c8fc59fa
+    Materials/CompletionCheckmark_green: !<reference> d5f15efd-d1a9-4878-af65-2b7884338dce
+    Materials/CompletionCheckmark_green|CompletionCheckmark_green|GraphPassInfo: !<reference> c2115359-ab0f-4078-8807-db5c47087653
+    Meshes/CompletionCheckmark: !<reference> b41a5ab5-e4f2-42b3-950f-46fe838d2f43
+    Scene: !<reference> d010380d-556e-4093-a4d5-5a856d1def51
+    aa52f94e3783f696: !<reference> f24a036f-5cab-4b33-bfb6-41fac7e6c956
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> d010380d-556e-4093-a4d5-5a856d1def51
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> bb86d59d-e5f7-435b-936a-1dc4bf31b8da
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/2c3387cc-fad7-4be1-7ef9-dffc7a589d1f>
+  PrefabRemaps:
+    []
+  Name: CompletionCheckmark
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f24a036f-5cab-4b33-4049-be05381936a9
+- !<SceneObject/396847d3-b0ae-4142-44e7-96c1fb7cceb6>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b8cc6a70-e896-4298-4cc0-d3f63703a605
+  Components:
+    []
+- !<SceneObject/b8cc6a70-e896-4298-4cc0-d3f63703a605>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2c3387cc-fad7-4be1-7ef9-dffc7a589d1f
+  Components:
+    []
+- !<ObjectPrefabAssetData/bb86d59d-e5f7-435b-936a-1dc4bf31b8da>
+  Prototype: !<ObjectOwner/751c3930-3a4e-4a03-990d-f456c918b920>
+    PackagePath: ""
+    objects:
+      - !<own> c7abc91d-734a-4b97-7e86-a0235eef75e0
+- !<SceneObject/c7abc91d-734a-4b97-7e86-a0235eef75e0>
+  PrefabRemaps:
+    []
+  Name: CompletionCheckmark
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 396847d3-b0ae-4142-44e7-96c1fb7cceb6
+  Components:
+    []
+- !<RenderMeshVisual/f24a036f-5cab-4b33-4049-be05381936a9>
+  PrefabRemaps:
+    []
+  Name: CompletionCheckmark
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d5f15efd-d1a9-4878-af65-2b7884338dce
+  Mesh: !<reference> b41a5ab5-e4f2-42b3-950f-46fe838d2f43
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

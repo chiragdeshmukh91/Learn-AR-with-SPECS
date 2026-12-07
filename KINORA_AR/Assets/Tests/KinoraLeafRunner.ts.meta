@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/9a783be6-017f-4cd8-883b-24a032c991d0>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 9e4d93dd-5712-479d-ae4a-a924b0af2af0
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 9e4d93dd-5712-479d-ae4a-a924b0af2af0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> da106f2a-b015-459e-a6dd-9b3fecdee15b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/da106f2a-b015-459e-a6dd-9b3fecdee15b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: a4888be6-af91-4cde-89af-2f9c882e4353
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    scenarioId: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - scenarioId: ""
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string scenarioId {"hint":"LEAF scenario id to auto-run in preview (empty = do nothing)"}'

@@ -1,0 +1,83 @@
+- !<AssetImportMetadata/b322bc25-8854-41a6-9c4c-2ae2014cf56a>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 09cfb6dd-04d6-4868-9ef6-a5fd434d9759
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 09cfb6dd-04d6-4868-9ef6-a5fd434d9759
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 35fd0545-b3a0-4d1f-a6c1-6e1c273db82b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/35fd0545-b3a0-4d1f-a6c1-6e1c273db82b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d131586c-37fb-4b39-8e29-f3cace0a1b2e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    arrowObject: false
+    arrowYOffsetCm: false
+    breathePeriodSec: false
+    cameraObject: false
+    directionUI: false
+    distanceCm: false
+    edgeOffsetXCm: false
+    fadeSec: false
+    hysteresisDeg: false
+    promptObject: false
+    promptYOffsetCm: false
+    viewHalfAngleHDeg: false
+    viewHalfAngleVDeg: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      arrowObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      promptObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      directionUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      edgeOffsetXCm: !<float> 11.000000
+      arrowYOffsetCm: !<float> -3.000000
+      promptYOffsetCm: !<float> 4.000000
+      distanceCm: !<float> 60.000000
+      viewHalfAngleHDeg: !<float> 15.000000
+      hysteresisDeg: !<float> 3.000000
+      viewHalfAngleVDeg: !<float> 17.000000
+      breathePeriodSec: !<float> 3.000000
+      fadeSec: 0.600000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject cameraObject {"hint":"Camera Object"}'
+    - '// @input SceneObject arrowObject {"hint":"DirectionArrow wrapper"}'
+    - '// @input SceneObject promptObject {"hint":"DirectionPrompt (has KinoraDirectionUI)"}'
+    - '// @input AssignableType_1 directionUI {"hint":"KinoraDirectionUI component that renders the prompt text"}'
+    - '// @input float edgeOffsetXCm = 13 {"hint":"Horizontal offset of the arrow from view center (cm, camera-local)"}'
+    - '// @input float arrowYOffsetCm = 4 {"hint":"Vertical offset of the arrow (cm, camera-local)"}'
+    - '// @input float promptYOffsetCm = 4 {"hint":"Vertical offset of the prompt (cm, camera-local)"}'
+    - '// @input float distanceCm = 60 {"hint":"Distance of the cue in front of the camera (cm)"}'
+    - '// @input float viewHalfAngleHDeg = 15 {"hint":"Horizontal half-angle of the view cone (degrees)"}'
+    - '// @input float hysteresisDeg = 3 {"hint":"Hysteresis (deg): the arrow appears only beyond half-angle + this, and fades only inside half-angle - this"}'
+    - '// @input float viewHalfAngleVDeg = 17 {"hint":"Unused: the in-view test is yaw-only (kept for scene compatibility)"}'
+    - '// @input float breathePeriodSec = 3 {"hint":"Breathing period of the arrow (seconds)"}'
+    - '// @input float fadeSec = 0.6 {"hint":"Fade in/out duration (seconds)"}'

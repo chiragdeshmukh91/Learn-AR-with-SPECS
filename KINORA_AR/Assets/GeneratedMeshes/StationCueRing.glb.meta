@@ -1,0 +1,153 @@
+- !<AssetImportMetadata/56ab9bfb-596d-430f-83f2-c8072e30350f>
+  ImportedAssetIds:
+    .hidden/StationCueRing_amber: !<reference> 90f6be79-796d-4da6-b019-3cf54b15209e
+    0c9e720772819b6e: !<reference> c50f01e1-7b84-4dec-8c8a-73d16a4e68e3
+    26ba073d67b9d0dd: !<reference> bbe5c66c-64b3-4b08-858e-1855df89e538
+    88ab437fd121cc69: !<reference> 5249db49-9202-4f50-9f07-349554bb275c
+    8c2c6f3cf8d060fd: !<reference> dfe189a4-ee9e-4a3a-8cc6-1cea31d9dbaa
+    Materials/StationCueRing_amber: !<reference> ad73333d-0da6-48e4-83c8-525f3b9b613f
+    Materials/StationCueRing_amberHalo: !<reference> 6d9591f1-b962-4b14-98e6-ba193844c02b
+    Materials/StationCueRing_amberHalo|StationCueRing_amberHalo|GraphPassInfo: !<reference> f8ce69b2-6d54-4f9b-aae3-4b1d6d60a8aa
+    Materials/StationCueRing_amber|StationCueRing_amber|GraphPassInfo: !<reference> 005b4200-234b-47ec-819e-0fb19fefbe7e
+    Meshes/StationCueRing: !<reference> cf9e6b92-d79d-405e-8988-77728b6af2a8
+    Meshes/StationCueRing1: !<reference> d6e22c9c-61e6-4749-ad77-6e3f0c0e15c7
+    Scene: !<reference> 07cf38bc-0999-4495-b511-0cb086e0c38e
+    ec85ccbe141cb8e0: !<reference> 72066a5e-e502-4803-b76e-5338052ae347
+    f804c08ae6c2beaf: !<reference> 64022103-b051-4b0f-bf37-723cd40615ec
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 07cf38bc-0999-4495-b511-0cb086e0c38e
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 3db6e182-d6ab-48f9-814b-97b56f41a64c
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<ObjectPrefabAssetData/3db6e182-d6ab-48f9-814b-97b56f41a64c>
+  Prototype: !<ObjectOwner/b555b27d-5cfa-4ff7-b4aa-1d632a04efb8>
+    PackagePath: ""
+    objects:
+      - !<own> bbe5c66c-64b3-4b08-7a71-e7aa20761ac7
+- !<SceneObject/5249db49-9202-4f50-60f8-cb6aab44d8a3>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> dfe189a4-ee9e-4a3a-7339-e315ce262455
+  Components:
+    []
+- !<RenderMeshVisual/64022103-b051-4b0f-40c8-8dc32bf9ea13>
+  PrefabRemaps:
+    []
+  Name: StationCueRing
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6d9591f1-b962-4b14-98e6-ba193844c02b
+  Mesh: !<reference> d6e22c9c-61e6-4749-ad77-6e3f0c0e15c7
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/72066a5e-e502-4803-4891-acc7fad51cb8>
+  PrefabRemaps:
+    []
+  Name: StationCueRing
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c50f01e1-7b84-4dec-7375-8c2e95b1971c
+    - !<own> 64022103-b051-4b0f-40c8-8dc32bf9ea13
+- !<SceneObject/bbe5c66c-64b3-4b08-7a71-e7aa20761ac7>
+  PrefabRemaps:
+    []
+  Name: StationCueRing
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5249db49-9202-4f50-60f8-cb6aab44d8a3
+  Components:
+    []
+- !<RenderMeshVisual/c50f01e1-7b84-4dec-7375-8c2e95b1971c>
+  PrefabRemaps:
+    []
+  Name: StationCueRing
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ad73333d-0da6-48e4-83c8-525f3b9b613f
+  Mesh: !<reference> cf9e6b92-d79d-405e-8988-77728b6af2a8
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/dfe189a4-ee9e-4a3a-7339-e315ce262455>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 72066a5e-e502-4803-4891-acc7fad51cb8
+  Components:
+    []
